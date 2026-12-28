@@ -1,0 +1,10 @@
+# Generated site (built by _src/build.py)
+_site/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# OS / editor noise
+.DS_Store
+Thumbs.db

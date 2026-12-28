@@ -1,0 +1,70 @@
+name: Nominate a specialist
+description: Suggest an SEO, AI search or digital marketing specialist connected to Bangladesh for the directory.
+title: "New specialist: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting someone for the directory. Nominations are reviewed against public sources before a profile is added.
+
+        **Please share only public, professional information.** Do not include email addresses, phone numbers, home addresses or private client details. The person you nominate does not need to be contacted first, but they should have a public professional presence.
+  - type: input
+    id: name
+    attributes:
+      label: Specialist's name
+      placeholder: Full name as published on their website or LinkedIn
+    validations:
+      required: true
+  - type: input
+    id: website
+    attributes:
+      label: Website
+      description: Their personal site, agency site or a public portfolio page.
+      placeholder: https://...
+    validations:
+      required: true
+  - type: input
+    id: linkedin
+    attributes:
+      label: LinkedIn or other public profile (optional)
+      placeholder: https://www.linkedin.com/in/...
+  - type: input
+    id: location
+    attributes:
+      label: Location (optional)
+      description: City and country as publicly listed, or just Bangladesh.
+      placeholder: e.g. Dhaka, Bangladesh
+  - type: textarea
+    id: expertise
+    attributes:
+      label: Areas of expertise
+      description: List the areas this person publicly works in, such as Technical SEO, Local SEO, AI Search / GEO, Content SEO, Paid Media or Web Development.
+      placeholder: Technical SEO, Local SEO, ...
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why should they be listed?
+      description: A short, factual note about their public work, experience or projects.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Public source for the details above
+      description: A link to the page where the information can be checked.
+      placeholder: https://...
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you submit
+      options:
+        - label: The information comes from public professional sources.
+          required: true
+        - label: I have not included private contact details or sensitive data.
+          required: true
+        - label: I understand a listing is alphabetical, not a ranking, score, award or endorsement.
+          required: true

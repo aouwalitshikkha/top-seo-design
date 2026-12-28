@@ -1,0 +1,61 @@
+name: Suggest a profile update
+description: Correct or add information on an existing specialist profile.
+title: "Profile update: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping keep the directory accurate. Every profile is compiled from public sources, so please link to a public page that supports your change.
+
+        **Do not include private information** such as email addresses, phone numbers, home addresses, client names or anything not already published by the specialist.
+  - type: input
+    id: profile
+    attributes:
+      label: Profile name or URL
+      description: The specialist's name, or the full link to their profile page.
+      placeholder: e.g. Khalid Farhan — https://aouwalitshikkha.github.io/top-seo-design/profiles/khalidfarhan/
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Which part needs an update?
+      options:
+        - Name or headline
+        - Location
+        - Website or social links
+        - Short description
+        - Overview
+        - Expertise areas or skills
+        - Experience (roles and dates)
+        - Projects
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change?
+      description: Tell us what is wrong or missing, and what it should say instead.
+      placeholder: The current text says ... It should say ...
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Public source
+      description: A public URL that supports the change (personal website, LinkedIn profile, company page).
+      placeholder: https://...
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you submit
+      options:
+        - label: The change is based on information the specialist or their organisation publishes publicly.
+          required: true
+        - label: I have not included private contact details, client information or other sensitive data.
+          required: true
+        - label: I understand listings are alphabetical and never ranked, scored or endorsed.
+          required: true
