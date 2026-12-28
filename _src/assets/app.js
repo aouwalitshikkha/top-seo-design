@@ -25,7 +25,7 @@
   var dirSection = document.getElementById('directory');
 
   var PAGE_SIZE = 12;
-  var COLORS = ['#1C5740', '#B73B24', '#115E59', '#5B3A73', '#334E68', '#7A4E12'];
+  var COLORS = ['#111111', '#333333', '#555555', '#222222', '#444444', '#606060'];
 
   var ICONS = {
     pin: '<svg class="ico ico-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>',

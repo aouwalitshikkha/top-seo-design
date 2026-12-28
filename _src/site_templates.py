@@ -126,7 +126,7 @@ def head(
 <title>{esc(full_title)}</title>
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{esc(canonical)}">
-<meta name="theme-color" content="#0E3B2B">
+<meta name="theme-color" content="#000000">
 <meta name="color-scheme" content="light">
 <meta name="robots" content="{robots}">
 <meta property="og:site_name" content="{SITE_NAME}">

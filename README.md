@@ -57,6 +57,7 @@ design/
 ### Design and performance choices
 
 - **Vanilla CSS only.** No Tailwind, no CSS framework, no build step for styles.
+- **Black-and-white palette.** A simple monochrome scheme — white paper, black ink and neutral greys — with contrast-checked text, links and focus states.
 - **No external requests at runtime.** No web fonts, analytics, trackers, cookies, CDNs or third-party images. Pages use the system serif/sans font stacks and inline SVG icons.
 - **Initials avatars, not photos.** Avatars are CSS/SVG-style initials blocks, so no portrait images are scraped or hotlinked.
 - **Static by default.** The home page is fully usable without JavaScript: the first 12 profiles and the complete A–Z index are in the HTML. JavaScript only adds client-side search, filtering, sorting and "show more" by lazy-loading `assets/directory.json` on first interaction.

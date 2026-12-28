@@ -134,7 +134,7 @@ FIELD_BLURBS = {
 }
 
 # Deterministic avatar palette (all pass 4.5:1 with cream text).
-AVATAR_COLORS = ["#1C5740", "#B73B24", "#115E59", "#5B3A73", "#334E68", "#7A4E12"]
+AVATAR_COLORS = ["#111111", "#333333", "#555555", "#222222", "#444444", "#606060"]
 
 BD_MARKERS = (
     "bangladesh", "dhaka", "sylhet", "chattogram", "chittagong", "khulna",
