@@ -121,7 +121,9 @@ Please keep nominations factual and linked to public sources, and never include 
 
 ## Deployment
 
-Every push to `main` triggers the GitHub Actions workflow in `.github/workflows/pages.yml`, which runs `python _src/build.py --out _site` and deploys the `_site` artifact to GitHub Pages. The generated files are committed at the repository root as well, so the site can also be previewed or served directly from a branch if needed.
+**One-time setup:** a repository administrator must enable Pages for the repository under **Settings → Pages → Source: GitHub Actions**. The workflow's `GITHUB_TOKEN` cannot enable Pages on its own, so the first run fails at that step until this is done.
+
+After that, every push to `main` triggers the GitHub Actions workflow in `.github/workflows/pages.yml`, which runs `python _src/build.py --out _site` and deploys the `_site` artifact to GitHub Pages. The generated files are committed at the repository root as well, so the site can also be previewed or served directly from a branch if needed.
 
 ## Licence and attribution
 
