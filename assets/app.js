@@ -114,9 +114,14 @@
     }
     if (focus.length > 3) tags += '<li class="tag-more">+' + (focus.length - 3) + '</li>';
     var color = COLORS[it.c % COLORS.length];
+    var photoSm = 'assets/portraits/' + it.s + '-sm.webp';
+    var photoLg = 'assets/portraits/' + it.s + '.webp';
     return '<article class="card">' +
       '<div class="card-top">' +
-        '<span class="avatar avatar-md" style="--av:' + color + '" aria-hidden="true">' + esc(it.i) + '</span>' +
+        '<span class="avatar avatar-md has-photo" style="--av:' + color + '">' +
+          '<span class="avatar-ini" aria-hidden="true">' + esc(it.i) + '</span>' +
+          '<img class="avatar-img" src="' + esc(photoSm) + '" srcset="' + esc(photoSm) + ' 144w, ' + esc(photoLg) + ' 288w" sizes="56px" width="144" height="144" alt="" loading="lazy" decoding="async">' +
+        '</span>' +
         '<div class="card-id">' +
           '<h3 class="card-name"><a class="card-link" href="profiles/' + esc(it.s) + '/">' + esc(it.n) + '</a></h3>' +
           '<p class="card-role">' + esc(it.r) + '</p>' +

@@ -48,7 +48,7 @@ NOMINATE_ISSUE = f"{ISSUES_NEW}?template=nominate.yml&title={quote('New speciali
 GITHUB_URL = REPO_URL
 
 INDEXED_LABEL = "December 2026"
-LAST_MOD = "2026-12-28"
+LAST_MOD = "2026-12-29"
 PAGE_SIZE = 12
 
 EMAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
@@ -319,14 +319,41 @@ def parse_short(text: str) -> str:
 # --------------------------------------------------------------------------
 # Assemble dataset
 # --------------------------------------------------------------------------
+def load_portraits() -> dict[int, dict]:
+    """Load the committed portrait manifest and check every optimized file exists."""
+    path = DATA_DIR / "portraits.json"
+    raw = json.loads(path.read_text(encoding="utf-8"))
+    if not isinstance(raw, list) or len(raw) != 110:
+        raise SystemExit(f"Expected 110 portrait records in {path.name}")
+    portraits: dict[int, dict] = {}
+    for item in raw:
+        no = int(item["no"])
+        if no in portraits:
+            raise SystemExit(f"Duplicate portrait record for #{no}")
+        for key in ("image", "thumb"):
+            rel = item.get(key, "")
+            if not rel.startswith("assets/portraits/") or not rel.endswith(".webp"):
+                raise SystemExit(f"Bad portrait path for #{no}: {rel!r}")
+            if not (ASSET_SRC / rel[len("assets/"):]).is_file():
+                raise SystemExit(f"Missing optimized portrait asset: {rel}")
+        portraits[no] = item
+    if sorted(portraits) != list(range(1, 111)):
+        raise SystemExit("Portrait records must cover serials 1-110")
+    return portraits
+
+
 def load_people() -> list[dict]:
     raw_people = json.loads((DATA_DIR / "people.json").read_text(encoding="utf-8"))
+    portraits = load_portraits()
     people: list[dict] = []
 
     for raw in raw_people:
         no = int(raw["no"])
         ov_path = find_file("overview", no)
         slug = parse_slug(ov_path, no)
+        portrait = portraits[no]
+        if portrait["slug"] != slug or portrait["name"].strip().lower() != raw["name"].strip().lower():
+            raise SystemExit(f"Portrait record does not match person #{no}: {portrait['name']} / {raw['name']}")
         ov = parse_overview(ov_path.read_text(encoding="utf-8"))
         short = parse_short(find_file("short-description", no).read_text(encoding="utf-8"))
         exp_text = find_file("expertise", no).read_text(encoding="utf-8")
@@ -348,6 +375,8 @@ def load_people() -> list[dict]:
             "sort_key": sort_key(name),
             "initials": initials_for(name),
             "color": AVATAR_COLORS[(no - 1) % len(AVATAR_COLORS)],
+            "photo": portrait["image"],
+            "photo_sm": portrait["thumb"],
             "role": ov["role"],
             "headline": ov["headline"],
             "headline_tail": ov["headline_tail"],
@@ -520,6 +549,14 @@ def check_output(out: Path, site: dict) -> None:
     dir_json = json.loads((out / "assets" / "directory.json").read_text(encoding="utf-8"))
     if len(dir_json) != 110:
         problems.append(f"directory.json has {len(dir_json)} entries")
+    portrait_dir = out / "assets" / "portraits"
+    webp_files = list(portrait_dir.glob("*.webp")) if portrait_dir.is_dir() else []
+    if len(webp_files) != 220:
+        problems.append(f"Expected 220 portrait WebP files, found {len(webp_files)}")
+    for item in dir_json:
+        for suffix in ("-sm.webp", ".webp"):
+            if not (portrait_dir / f"{item['s']}{suffix}").is_file():
+                problems.append(f"Missing portrait asset for {item['s']}: {item['s']}{suffix}")
     if problems:
         raise SystemExit("Output checks failed:\n - " + "\n - ".join(problems[:30]))
 

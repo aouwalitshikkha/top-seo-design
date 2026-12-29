@@ -18,7 +18,7 @@ ISSUES_NEW = f"{REPO_URL}/issues/new"
 UPDATE_ISSUE = f"{ISSUES_NEW}?template=profile-update.yml&title={quote('Profile update: ')}"
 NOMINATE_ISSUE = f"{ISSUES_NEW}?template=nominate.yml&title={quote('New specialist: ')}"
 INDEXED_LABEL = "December 2026"
-LAST_MOD = "2026-12-28"
+LAST_MOD = "2026-12-29"
 HOME_DESC = (
     "An independent, A\u2013Z directory of 110 SEO, AI search and digital marketing "
     "specialists connected to Bangladesh. Browse expertise, career history and projects."
@@ -223,7 +223,7 @@ def site_footer(home_rel: str) -> str:
     </nav>
     <div class="footer-col footer-notes">
       <h2 class="footer-h">Data notes</h2>
-      <p>Compiled from public websites, LinkedIn profiles and other public sources. Last indexed {INDEXED_LABEL}.</p>
+      <p>Compiled from public websites, LinkedIn profiles and other public sources. Portraits are public professional photos collected 29 December 2026. Last indexed {INDEXED_LABEL}.</p>
       <p>Emails and phone numbers are left out on purpose. A listing is not an endorsement.</p>
     </div>
   </div>
@@ -234,10 +234,26 @@ def site_footer(home_rel: str) -> str:
 </footer>"""
 
 
-def avatar(p: dict, size: str = "md") -> str:
+def avatar(p: dict, size: str = "md", home_rel: str = "", alt: str = "", eager: bool = False) -> str:
+    """Portrait avatar with an initials fallback underneath if the image fails."""
+    full = f'{home_rel}{p["photo"]}'
+    thumb = f'{home_rel}{p["photo_sm"]}'
+    if size == "xl":
+        img = (
+            f'<img class="avatar-img" src="{esc(full)}" width="288" height="288" '
+            f'alt="{esc(alt)}" decoding="async"'
+            + (' fetchpriority="high"' if eager else ' loading="lazy"')
+            + ">"
+        )
+    else:
+        srcset = f"{esc(thumb)} 144w, {esc(full)} 288w"
+        img = (
+            f'<img class="avatar-img" src="{esc(thumb)}" srcset="{srcset}" sizes="56px" '
+            f'width="144" height="144" alt="{esc(alt)}" loading="lazy" decoding="async">'
+        )
     return (
-        f'<span class="avatar avatar-{size}" style="--av:{p["color"]}" aria-hidden="true">'
-        f'{esc(p["initials"])}</span>'
+        f'<span class="avatar avatar-{size} has-photo" style="--av:{p["color"]}">'
+        f'<span class="avatar-ini" aria-hidden="true">{esc(p["initials"])}</span>{img}</span>'
     )
 
 
@@ -272,7 +288,7 @@ def profile_card(p: dict, home_rel: str, show_desc: bool = True, level: int = 3)
     desc_html = f'<p class="card-desc">{esc(p["short"])}</p>' if show_desc else ""
     return f"""<article class="card">
   <div class="card-top">
-    {avatar(p, "md")}
+    {avatar(p, "md", home_rel)}
     <div class="card-id">
       <h{level} class="card-name"><a class="card-link" href="{esc(href)}">{esc(p["name"])}</a></h{level}>
       <p class="card-role">{esc(p["role"])}</p>
@@ -579,7 +595,7 @@ def home_page(site: dict) -> str:
           <li>
             <span class="step-n" aria-hidden="true">01</span>
             <h3>Compiled from public sources</h3>
-            <p>Websites, LinkedIn profiles and other public pages, captured 26 December 2026.</p>
+            <p>Websites, LinkedIn profiles and other public pages, captured 26 December 2026; portraits collected 29 December 2026.</p>
           </li>
           <li>
             <span class="step-n" aria-hidden="true">02</span>
@@ -648,6 +664,7 @@ def profile_jsonld(p: dict) -> dict:
         "@id": person_id,
         "name": p["name"],
         "url": url,
+        "image": abs_url(p["photo"]),
         "description": p["short"],
         "jobTitle": p["role"],
         "knowsAbout": p["focus"],
@@ -882,6 +899,7 @@ def profile_page(p: dict, site: dict) -> str:
   </div>
 </section>"""
 
+    portrait_alt = f'Portrait of {p["name"]}'
     head_html = head(
         title=title,
         desc=desc,
@@ -909,7 +927,7 @@ def profile_page(p: dict, site: dict) -> str:
   <section class="p-hero" aria-labelledby="p-name">
     <div class="wrap p-hero-in">
       <div class="p-hero-top">
-        {avatar(p, "xl")}
+        {avatar(p, "xl", home_rel, alt=portrait_alt, eager=True)}
         <div class="p-hero-id">
           <p class="eyebrow eyebrow-light"><span class="eyebrow-line" aria-hidden="true"></span>Specialist profile \u00b7 {esc(p["location"])}</p>
           <h1 id="p-name">{esc(p["name"])}</h1>

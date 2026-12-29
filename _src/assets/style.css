@@ -359,9 +359,11 @@ h1 em, h2 em {
 
 /* ---------- Avatars ---------- */
 .avatar {
+  position: relative;
   display: inline-grid;
   place-items: center;
   flex: none;
+  overflow: hidden;
   background: var(--av, var(--forest));
   color: var(--cream);
   font-family: var(--serif);
@@ -371,8 +373,20 @@ h1 em, h2 em {
   -webkit-user-select: none;
   user-select: none;
 }
-.avatar-md { width: 48px; height: 48px; font-size: 1rem; border-radius: 14px; }
-.avatar-xl { width: 104px; height: 104px; font-size: 2.1rem; border-radius: 26px; box-shadow: 0 20px 40px -22px rgba(0, 0, 0, .65), inset 0 0 0 1px rgba(255, 255, 255, .18); }
+.avatar-ini { display: grid; place-items: center; }
+.avatar-img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.avatar-md { width: 56px; height: 56px; font-size: 1.05rem; border-radius: 18px; }
+.avatar-xl { width: 128px; height: 128px; font-size: 2.3rem; border-radius: 32px; box-shadow: 0 20px 40px -22px rgba(0, 0, 0, .65), inset 0 0 0 1px rgba(255, 255, 255, .18); }
+.avatar.has-photo { box-shadow: 0 0 0 1px rgba(0, 0, 0, .1); }
+.avatar-xl.has-photo { box-shadow: 0 20px 40px -22px rgba(0, 0, 0, .65), 0 0 0 1px rgba(255, 255, 255, .24); }
 
 /* ---------- Sections ---------- */
 .section { padding-block: clamp(54px, 6.8vw, 90px); }
@@ -1520,10 +1534,15 @@ h1 em, h2 em {
 .cards-related { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 13px; }
 .cards-related .card { padding: 16px 15px 13px; }
 .cards-related .card:hover { transform: none; }
+.cards-related .card-top { align-items: flex-start; }
 .cards-related .card-desc { display: none; }
 .cards-related .card-role { -webkit-line-clamp: 3; }
 .cards-related .card-tags li { font-size: .68rem; padding: 3px 8px; }
-.cards-related .card-loc span { max-width: 108px; }
+.cards-related .card-foot { gap: 6px; }
+.cards-related .card-loc span { max-width: 134px; }
+.cards-related .card-links { gap: 0; }
+.cards-related .icon-link { width: 27px; height: 28px; }
+.cards-related .icon-link .ico { width: 14px; height: 14px; }
 
 /* ==========================================================================
    404
@@ -1615,7 +1634,7 @@ h1 em, h2 em {
   .brand-word { font-size: 1.12rem; }
   .brand-mark { width: 35px; height: 35px; font-size: .92rem; border-radius: 10px 10px 10px 4px; }
   .p-hero-top { flex-direction: column; align-items: flex-start; gap: 18px; }
-  .avatar-xl { width: 82px; height: 82px; font-size: 1.65rem; border-radius: 22px; }
+  .avatar-xl { width: 96px; height: 96px; font-size: 1.85rem; border-radius: 26px; }
   .p-aside { grid-template-columns: minmax(0, 1fr); }
   .entry-body { padding-left: 0; margin-top: 14px; }
   .skill-chips { padding-left: 0; }

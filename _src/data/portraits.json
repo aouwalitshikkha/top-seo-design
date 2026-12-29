@@ -1,0 +1,2422 @@
+[
+ {
+  "no": 1,
+  "slug": "khalidfarhan",
+  "name": "Khalid Farhan",
+  "source_file": "001 - Khalid Farhan.jpg",
+  "source_page": "https://khalidfarhan.com/challenge?ref=mahejabin-sultana",
+  "image_url": "https://khalidfarhan.com/businessschool/khalid.webp",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   0,
+   0,
+   640,
+   640
+  ],
+  "source_size": [
+   640,
+   720
+  ],
+  "image": "assets/portraits/khalidfarhan.webp",
+  "thumb": "assets/portraits/khalidfarhan-sm.webp"
+ },
+ {
+  "no": 2,
+  "slug": "mdfarukkhan",
+  "name": "Md Faruk Khan",
+  "source_file": "002 - Md Faruk Khan.jpg",
+  "source_page": "https://www.mdfarukkhan.com/about",
+  "image_url": "https://www.mdfarukkhan.com/assets/media/app/about/asset-2f92711290.webp",
+  "note": "own about page portrait (replaced infographic card)",
+  "confidence": "standard",
+  "crop": [
+   127,
+   0,
+   467,
+   339
+  ],
+  "source_size": [
+   800,
+   467
+  ],
+  "image": "assets/portraits/mdfarukkhan.webp",
+  "thumb": "assets/portraits/mdfarukkhan-sm.webp"
+ },
+ {
+  "no": 3,
+  "slug": "hridoychowdhury",
+  "name": "Hridoy Chowdhury",
+  "source_file": "003 - Hridoy Chowdhury.jpg",
+  "source_page": "https://hridoychowdhury.com/about/",
+  "image_url": "https://hridoychowdhury.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-07-at-8.03.08-PM-2.jpeg",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   53,
+   49,
+   483,
+   479
+  ],
+  "source_size": [
+   533,
+   800
+  ],
+  "image": "assets/portraits/hridoychowdhury.webp",
+  "thumb": "assets/portraits/hridoychowdhury-sm.webp"
+ },
+ {
+  "no": 4,
+  "slug": "nasiruddinshamim",
+  "name": "Nasir Uddin Shamim",
+  "source_file": "004 - Nasir Uddin Shamim.jpg",
+  "source_page": "https://nshamimpro.com/docs/who-is-nasir-uddin-shamim/",
+  "image_url": "https://video.xx.fbcdn.net/o1/v/t2/f2/m343/AQNmuZd1PnrFpxjqbAYQ7-87oqzc1r-2yL9DevdKUd4irnnnCCi5MiIayAyGAAfDqDohfCcDwZwKh--kbEStjxLmPgN_?_nc_ht=video.xx.fbcdn.net&_nc_sid=d0ad10&ccb=9-4&oh=00_AQYqNeQ_yEYhR8YCdri6Bo4Q-ZUwiBBVk1VNdlg8tpdZgw&oe=6B353BD4",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   186,
+   136,
+   719,
+   669
+  ],
+  "source_size": [
+   800,
+   671
+  ],
+  "image": "assets/portraits/nasiruddinshamim.webp",
+  "thumb": "assets/portraits/nasiruddinshamim-sm.webp"
+ },
+ {
+  "no": 5,
+  "slug": "abdulaouwal",
+  "name": "Abdul Aouwal",
+  "source_file": "005 - Abdul Aouwal.jpg",
+  "source_page": "https://abdulaouwal.com/course/technical-seo-fundamentals/",
+  "image_url": "https://abdulaouwal.com/static/images/abdul-aouwal.webp",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   66,
+   0,
+   634,
+   567
+  ],
+  "source_size": [
+   800,
+   800
+  ],
+  "image": "assets/portraits/abdulaouwal.webp",
+  "thumb": "assets/portraits/abdulaouwal-sm.webp"
+ },
+ {
+  "no": 6,
+  "slug": "jinnatulhasan",
+  "name": "Jinnat Ul Hasan",
+  "source_file": "006 - Jinnat Ul Hasan.jpg",
+  "source_page": "https://juh.io/blog/investment-tracker-claude-code/",
+  "image_url": "https://juh.io/images/offer-hasan.webp",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   6,
+   0,
+   517,
+   511
+  ],
+  "source_size": [
+   600,
+   800
+  ],
+  "image": "assets/portraits/jinnatulhasan.webp",
+  "thumb": "assets/portraits/jinnatulhasan-sm.webp"
+ },
+ {
+  "no": 7,
+  "slug": "smlutforrahman",
+  "name": "S M Lutfor Rahman",
+  "source_file": "007 - S M Lutfor Rahman.jpg",
+  "source_page": "https://lutforpro.com/",
+  "image_url": "https://lutforpro.com/wp-content/uploads/s-m-lutfor-rahman-2.png",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   142,
+   0,
+   367,
+   225
+  ],
+  "source_size": [
+   584,
+   800
+  ],
+  "image": "assets/portraits/smlutforrahman.webp",
+  "thumb": "assets/portraits/smlutforrahman-sm.webp"
+ },
+ {
+  "no": 8,
+  "slug": "faisalmustafa",
+  "name": "Faisal Mustafa",
+  "source_file": "008 - Faisal Mustafa.jpg",
+  "source_page": "https://faisalmustafa.me/service/ai-seo/",
+  "image_url": "https://faisalmustafa.me/wp-content/uploads/2026/10/aeo-and-geo-specialist-in-bangladesh.webp",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   105,
+   0,
+   667,
+   562
+  ],
+  "source_size": [
+   671,
+   800
+  ],
+  "image": "assets/portraits/faisalmustafa.webp",
+  "thumb": "assets/portraits/faisalmustafa-sm.webp"
+ },
+ {
+  "no": 9,
+  "slug": "abulkashem",
+  "name": "Abul Kashem",
+  "source_file": "009 - Abul Kashem.jpg",
+  "source_page": "https://www.abulkashem.com/about",
+  "image_url": "https://www.abulkashem.com/images/profile.jpg",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   155,
+   77,
+   640,
+   562
+  ],
+  "source_size": [
+   800,
+   737
+  ],
+  "image": "assets/portraits/abulkashem.webp",
+  "thumb": "assets/portraits/abulkashem-sm.webp"
+ },
+ {
+  "no": 10,
+  "slug": "nahidhasan",
+  "name": "Nahid Hasan",
+  "source_file": "010 - Nahid Hasan.jpg",
+  "source_page": "https://www.bizcope.com/about/",
+  "image_url": "https://www.bizcope.com/wp-content/uploads/2022/03/Nahid-vai.png",
+  "note": "Bizcope team page headshot (replaced wide stage shot)",
+  "confidence": "standard",
+  "crop": [
+   180,
+   0,
+   649,
+   469
+  ],
+  "source_size": [
+   800,
+   800
+  ],
+  "image": "assets/portraits/nahidhasan.webp",
+  "thumb": "assets/portraits/nahidhasan-sm.webp"
+ },
+ {
+  "no": 11,
+  "slug": "sheikhshadishuvo",
+  "name": "Sheikh Shadi Shuvo",
+  "source_file": "011 - Sheikh Shadi Shuvo.jpg",
+  "source_page": "https://backlinkexpress.com/blog/guest-blogging-benefits",
+  "image_url": "https://backlinkexpress.com/wp-content/uploads/2026/10/sheikh-shadi-shuvo.jpg",
+  "note": "named author headshot (replaced extreme close crop)",
+  "confidence": "standard",
+  "crop": [
+   0,
+   0,
+   600,
+   600
+  ],
+  "source_size": [
+   600,
+   600
+  ],
+  "image": "assets/portraits/sheikhshadishuvo.webp",
+  "thumb": "assets/portraits/sheikhshadishuvo-sm.webp"
+ },
+ {
+  "no": 12,
+  "slug": "mdraihanislam",
+  "name": "MD Raihan Islam",
+  "source_file": "012 - MD Raihan Islam.jpg",
+  "source_page": "https://www.seoservicebd.com/",
+  "image_url": "https://www.seoservicebd.com/assets/hero-founder-bd-BthPSZ6S.jpg",
+  "note": "SEO Service BD founder hero photo; matches EverybodyWiki 'SEO Wizard Md Raihan Islam' photo. Own site blocked by firewall, identity medium confidence",
+  "confidence": "medium",
+  "crop": [
+   212,
+   0,
+   655,
+   443
+  ],
+  "source_size": [
+   800,
+   800
+  ],
+  "image": "assets/portraits/mdraihanislam.webp",
+  "thumb": "assets/portraits/mdraihanislam-sm.webp"
+ },
+ {
+  "no": 13,
+  "slug": "tanveerevanrahat",
+  "name": "Tanveer Evan Rahat",
+  "source_file": "013 - Tanveer Evan Rahat.jpg",
+  "source_page": "https://www.tanveerevanrahat.com/",
+  "image_url": "https://video.xx.fbcdn.net/o1/v/t2/f2/m343/AQPzfV9Np9JIcwTcQHei-ktFjByzgBHLSSB769_qFiT1kEvUzevePFkPOdx866DKLWgIwT8GLqDW_dmfQ6Nf6GnezXMP?_nc_ht=video.xx.fbcdn.net&_nc_sid=d0ad10&ccb=9-4&oh=00_AQYvoR-FzAlr3AZ3CcPaHQPMjK5lUFO0iRq1lnOfl5ZfCQ&oe=6B355F30",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   0,
+   64,
+   355,
+   419
+  ],
+  "source_size": [
+   355,
+   800
+  ],
+  "image": "assets/portraits/tanveerevanrahat.webp",
+  "thumb": "assets/portraits/tanveerevanrahat-sm.webp"
+ },
+ {
+  "no": 14,
+  "slug": "nazirulislamnakib",
+  "name": "Nazirul Islam Nakib",
+  "source_file": "014 - Nazirul Islam Nakib.jpg",
+  "source_page": "https://nakibit.com",
+  "image_url": "https://nakibit.com/wp-content/uploads/2026/11/Nazirul-Islam-Nakib-SEO-Expert-in-Bangladesh--683x1024.jpg",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   41,
+   43,
+   497,
+   499
+  ],
+  "source_size": [
+   534,
+   800
+  ],
+  "image": "assets/portraits/nazirulislamnakib.webp",
+  "thumb": "assets/portraits/nazirulislamnakib-sm.webp"
+ },
+ {
+  "no": 15,
+  "slug": "masumbillahbhuiyan",
+  "name": "Masum Billah Bhuiyan",
+  "source_file": "015 - Masum Billah Bhuiyan.jpg",
+  "source_page": "https://hellomasum.com/about-me/",
+  "image_url": "https://video.xx.fbcdn.net/o1/v/t2/f2/m343/AQOShuLT9MHWcrH7CwRU3iVS5b74D8daJbPIjuL4NNS2cbYj08acQvB6nfOrQg5Lgt4C2ymjwDKrMROMcCGXNEfFMlmb?_nc_ht=video.xx.fbcdn.net&_nc_sid=d0ad10&ccb=9-4&oh=00_AQamuLK5BKt8AGn3eZJkiKdkrzdrcVfIF3uBMGJSBsBw1A&oe=6B3540D8",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   20,
+   0,
+   348,
+   329
+  ],
+  "source_size": [
+   488,
+   520
+  ],
+  "image": "assets/portraits/masumbillahbhuiyan.webp",
+  "thumb": "assets/portraits/masumbillahbhuiyan-sm.webp"
+ },
+ {
+  "no": 16,
+  "slug": "sadekurrahman",
+  "name": "Sadekur Rahman",
+  "source_file": "016 - Sadekur Rahman.jpg",
+  "source_page": "https://sadekurrahman.com/services/webflow-seo",
+  "image_url": "https://sadekurrahman.com/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Foaok0prv%2Fimage%2Fupload%2Fv1793045265%2Fsadekur%2Fphotos%2Fsadekur-office-chair.webp&w=3840&q=75",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   184,
+   191,
+   464,
+   472
+  ],
+  "source_size": [
+   600,
+   800
+  ],
+  "image": "assets/portraits/sadekurrahman.webp",
+  "thumb": "assets/portraits/sadekurrahman-sm.webp"
+ },
+ {
+  "no": 17,
+  "slug": "mahbubosmane",
+  "name": "Mahbub Osmane",
+  "source_file": "017 - Mahbub Osmane.jpg",
+  "source_page": "https://mahbubosmane.com/mahbub-osmane/",
+  "image_url": "https://mahbubosmane.com/wp-content/uploads/2025/08/mo-sss4-1024x574.jpeg",
+  "note": "cropped to subject",
+  "confidence": "standard",
+  "crop": [
+   0,
+   0,
+   410,
+   410
+  ],
+  "source_size": [
+   410,
+   574
+  ],
+  "image": "assets/portraits/mahbubosmane.webp",
+  "thumb": "assets/portraits/mahbubosmane-sm.webp"
+ },
+ {
+  "no": 18,
+  "slug": "mohammadsujansarkar",
+  "name": "Mohammad Sujan Sarkar",
+  "source_file": "018 - Mohammad Sujan Sarkar.jpg",
+  "source_page": "https://onelittleweb.com/author/sujan-sarkar/",
+  "image_url": "https://onelittleweb.com/wp-content/uploads/2023/05/ezgif-4-ddc471cccd.jpg",
+  "note": "author profile photo (replaced 3-panel collage)",
+  "confidence": "standard",
+  "crop": [
+   0,
+   0,
+   500,
+   500
+  ],
+  "source_size": [
+   500,
+   500
+  ],
+  "image": "assets/portraits/mohammadsujansarkar.webp",
+  "thumb": "assets/portraits/mohammadsujansarkar-sm.webp"
+ },
+ {
+  "no": 19,
+  "slug": "khondokarasifulislam",
+  "name": "Khondokar Asiful Islam",
+  "source_file": "019 - Khondokar Asiful Islam.jpg",
+  "source_page": "https://www.gtmskills.com/thebigasif",
+  "image_url": "https://missingintent.com/author-asif.jpg",
+  "note": "photo on his gtmskills profile page (The SEO Event shirt); earlier Twitter result was a different person",
+  "confidence": "standard",
+  "crop": [
+   118,
+   0,
+   764,
+   647
+  ],
+  "source_size": [
+   800,
+   800
+  ],
+  "image": "assets/portraits/khondokarasifulislam.webp",
+  "thumb": "assets/portraits/khondokarasifulislam-sm.webp"
+ },
+ {
+  "no": 20,
+  "slug": "abutahersumon",
+  "name": "Abu Taher Sumon",
+  "source_file": "020 - Abu Taher Sumon.jpg",
+  "source_page": "https://vizibleseo.com/best-seo-expert-in-bangladesh/",
+  "image_url": "https://vizibleseo.com/wp-content/uploads/2024/01/Abu-Taher-Sumon.webp",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   0,
+   0,
+   512,
+   512
+  ],
+  "source_size": [
+   512,
+   512
+  ],
+  "image": "assets/portraits/abutahersumon.webp",
+  "thumb": "assets/portraits/abutahersumon-sm.webp"
+ },
+ {
+  "no": 21,
+  "slug": "mdyousufali",
+  "name": "Md. Yousuf Ali",
+  "source_file": "021 - Md. Yousuf Ali.jpg",
+  "source_page": "https://www.ranktrends.com/md-yousuf-ali/",
+  "image_url": "https://www.ranktrends.com/wp-content/uploads/2024/01/Md.-Yousuf-Ali.jpg",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   100,
+   0,
+   726,
+   625
+  ],
+  "source_size": [
+   800,
+   799
+  ],
+  "image": "assets/portraits/mdyousufali.webp",
+  "thumb": "assets/portraits/mdyousufali-sm.webp"
+ },
+ {
+  "no": 22,
+  "slug": "mdomarmakki",
+  "name": "MD Omar Makki",
+  "source_file": "022 - MD Omar Makki.jpg",
+  "source_page": "https://omarmakki.com/",
+  "image_url": "https://mdomarmakki.com/MD-Omar-Makki-CEO-Founder-of-Tech-Makki.png",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   71,
+   109,
+   457,
+   496
+  ],
+  "source_size": [
+   584,
+   800
+  ],
+  "image": "assets/portraits/mdomarmakki.webp",
+  "thumb": "assets/portraits/mdomarmakki-sm.webp"
+ },
+ {
+  "no": 23,
+  "slug": "shaikmohammadajijulislam",
+  "name": "Shaik Mohammad Ajijul Islam",
+  "source_file": "023 - Shaik Mohammad Ajijul Islam.jpg",
+  "source_page": "https://holisticseo.agency/team-ajijul/shaik-ajijul-islam/",
+  "image_url": "https://holisticseo.agency/shaik-mohammad-ajijul-islam.jpg",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   104,
+   117,
+   476,
+   488
+  ],
+  "source_size": [
+   597,
+   800
+  ],
+  "image": "assets/portraits/shaikmohammadajijulislam.webp",
+  "thumb": "assets/portraits/shaikmohammadajijulislam-sm.webp"
+ },
+ {
+  "no": 24,
+  "slug": "bdsbulbulahmed",
+  "name": "BDS Bulbul Ahmed",
+  "source_file": "024 - BDS Bulbul Ahmed.jpg",
+  "source_page": "https://bdsdigitalmarketingagency.com/",
+  "image_url": "https://bdsdigitalmarketingagency.com/wp-content/uploads/2026/05/BDS-Bulbul-ahmed-84-1.png",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   45,
+   11,
+   337,
+   302
+  ],
+  "source_size": [
+   413,
+   604
+  ],
+  "image": "assets/portraits/bdsbulbulahmed.webp",
+  "thumb": "assets/portraits/bdsbulbulahmed-sm.webp"
+ },
+ {
+  "no": 25,
+  "slug": "kamrulhasannaim",
+  "name": "Kamrul Hasan Naim",
+  "source_file": "025 - Kamrul Hasan Naim.jpg",
+  "source_page": "https://www.cityonlinebd.net/wifi-solutions/",
+  "image_url": "https://video.xx.fbcdn.net/o1/v/t2/f2/m343/AQMAj8eefH0bEVzwBe4OnRWHRq0sRcHY6X2Wd26_OxXiF1N81h6snj6ncHDp5UJ_ywzat3D6Mn9O5Umfa13aPcfi1bg4?_nc_ht=video.xx.fbcdn.net&_nc_sid=d0ad10&ccb=9-4&oh=00_AQZixXdPdO5nr-djA5s281eAwb2SLodKR_MM5xLfUNvnBg&oe=6B3545FB",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   40,
+   0,
+   785,
+   745
+  ],
+  "source_size": [
+   796,
+   800
+  ],
+  "image": "assets/portraits/kamrulhasannaim.webp",
+  "thumb": "assets/portraits/kamrulhasannaim-sm.webp"
+ },
+ {
+  "no": 26,
+  "slug": "shahidulafridi",
+  "name": "Shahidul Afridi",
+  "source_file": "026 - Shahidul Afridi.jpg",
+  "source_page": "https://markertion.com/about/",
+  "image_url": "https://markertion.com/wp-content/uploads/2025/09/Shahidul-Afridi.jpg",
+  "note": "about-page photo with full name in filename (same person as profile-pic result, cleaner crop)",
+  "confidence": "standard",
+  "crop": [
+   22,
+   0,
+   501,
+   480
+  ],
+  "source_size": [
+   512,
+   512
+  ],
+  "image": "assets/portraits/shahidulafridi.webp",
+  "thumb": "assets/portraits/shahidulafridi-sm.webp"
+ },
+ {
+  "no": 27,
+  "slug": "rasedulislamrupom",
+  "name": "Rasedul Islam Rupom",
+  "source_file": "027 - Rasedul Islam Rupom.jpg",
+  "source_page": "https://rirupom.com/about/",
+  "image_url": "https://rirupom.com/wp-content/uploads/2025/07/Rasedul-Islam-1-1-scaled.jpg",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   204,
+   16,
+   516,
+   329
+  ],
+  "source_size": [
+   767,
+   800
+  ],
+  "image": "assets/portraits/rasedulislamrupom.webp",
+  "thumb": "assets/portraits/rasedulislamrupom-sm.webp"
+ },
+ {
+  "no": 28,
+  "slug": "tamzidullah",
+  "name": "Tamzid Ullah",
+  "source_file": "028 - Tamzid Ullah.jpg",
+  "source_page": "https://mdtamzidullah.com/",
+  "image_url": "https://mdtamzidullah.com/wp-content/uploads/2026/11/tamzid-ullah-seo-expert-about.jpeg",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   0,
+   0,
+   498,
+   498
+  ],
+  "source_size": [
+   498,
+   600
+  ],
+  "image": "assets/portraits/tamzidullah.webp",
+  "thumb": "assets/portraits/tamzidullah-sm.webp"
+ },
+ {
+  "no": 29,
+  "slug": "tanzidaltuhin",
+  "name": "Tanzid Al Tuhin",
+  "source_file": "029 - Tanzid Al Tuhin.jpg",
+  "source_page": "https://www.tanzidaltuhin.com/services/digital-pr-brand-entity",
+  "image_url": "https://tanzidaltuhin.com/images/tanzid-hero-portrait.webp",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   55,
+   0,
+   556,
+   501
+  ],
+  "source_size": [
+   674,
+   800
+  ],
+  "image": "assets/portraits/tanzidaltuhin.webp",
+  "thumb": "assets/portraits/tanzidaltuhin-sm.webp"
+ },
+ {
+  "no": 30,
+  "slug": "bmsuman",
+  "name": "BM Suman",
+  "source_file": "030 - BM Suman.jpg",
+  "source_page": "https://bmsuman.com/",
+  "image_url": "https://bmsuman.com/wp-content/uploads/2026/03/sumon-1.jpg",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   0,
+   0,
+   800,
+   800
+  ],
+  "source_size": [
+   800,
+   800
+  ],
+  "image": "assets/portraits/bmsuman.webp",
+  "thumb": "assets/portraits/bmsuman-sm.webp"
+ },
+ {
+  "no": 31,
+  "slug": "rokibulislamshuvo",
+  "name": "Rokibul Islam Shuvo",
+  "source_file": "031 - Rokibul Islam Shuvo.jpg",
+  "source_page": "https://growwithrokibul.com/",
+  "image_url": "https://growwithrokibul.com/wp-content/uploads/2026/07/rokibul-islam-portrait.jpg",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   177,
+   77,
+   607,
+   507
+  ],
+  "source_size": [
+   665,
+   800
+  ],
+  "image": "assets/portraits/rokibulislamshuvo.webp",
+  "thumb": "assets/portraits/rokibulislamshuvo-sm.webp"
+ },
+ {
+  "no": 32,
+  "slug": "taslimaakter",
+  "name": "Taslima Akter",
+  "source_file": "032 - Taslima Akter.jpg",
+  "source_page": "https://www.linkedin.com/posts/contact-taslima_plumbing-googleads-leadgeneration-activity-7497650999411683328-3QFB",
+  "image_url": "https://media.licdn.com/dms/image/v2/D5603AQEOCHib78R12g/profile-displayphoto-scale_400_400/B56Z8PQ3ECG0Ag-/0/1782667508014?e=2147483647&v=beta&t=LYAcHThadsOc3GXFg7Mp54mUjgDk534DNBkhGZW-M_Y",
+  "note": "LinkedIn profile photo from her SEO post; matches Woptio team photo. Earlier headshot was a US academic with the same name",
+  "confidence": "standard",
+  "crop": [
+   0,
+   0,
+   400,
+   400
+  ],
+  "source_size": [
+   400,
+   400
+  ],
+  "image": "assets/portraits/taslimaakter.webp",
+  "thumb": "assets/portraits/taslimaakter-sm.webp"
+ },
+ {
+  "no": 33,
+  "slug": "shamimurrahaman",
+  "name": "Shamimur Rahaman",
+  "source_file": "033 - Shamimur Rahaman.jpg",
+  "source_page": "https://shamimurrahaman.com/",
+  "image_url": "https://shamimurrahaman.com/wp-content/uploads/2024/06/local-seo-expert-in-bangladesh.png",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   10,
+   0,
+   370,
+   360
+  ],
+  "source_size": [
+   408,
+   612
+  ],
+  "image": "assets/portraits/shamimurrahaman.webp",
+  "thumb": "assets/portraits/shamimurrahaman-sm.webp"
+ },
+ {
+  "no": 34,
+  "slug": "mobassirmia",
+  "name": "Mobassir Mia",
+  "source_file": "034 - Mobassir Mia.jpg",
+  "source_page": "https://mobassirmia.com/seo-expert-in-mymensingh/",
+  "image_url": "https://mobassirmia.com/wp-content/uploads/2025/05/Mobassir-Mia-Organic-SEO-Consultant-and-Certified-SEO-Expert-from-Bangladesh0.webp",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   57,
+   0,
+   519,
+   461
+  ],
+  "source_size": [
+   587,
+   800
+  ],
+  "image": "assets/portraits/mobassirmia.webp",
+  "thumb": "assets/portraits/mobassirmia-sm.webp"
+ },
+ {
+  "no": 35,
+  "slug": "mdmumin",
+  "name": "Md Mumin",
+  "source_file": "035 - Md Mumin.jpg",
+  "source_page": "https://mdmumin.com/",
+  "image_url": "https://video.xx.fbcdn.net/o1/v/t2/f2/m343/AQObPJ8zOIjZPFwKQ2SjNmAwfSS767mhoamBt1MbCw9IvS2DNsgk7SaF5LhEVe_g7gmSWR_vr8CIHtMl5j2Lts51KOIR?_nc_ht=video.xx.fbcdn.net&_nc_sid=d0ad10&ccb=9-4&oh=00_AQbX95InMJ8FzzPYxE5lS_A_txXQ8SLrcrm3ZmGF40lmrg&oe=6B356203",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   6,
+   2,
+   411,
+   407
+  ],
+  "source_size": [
+   420,
+   420
+  ],
+  "image": "assets/portraits/mdmumin.webp",
+  "thumb": "assets/portraits/mdmumin-sm.webp"
+ },
+ {
+  "no": 36,
+  "slug": "alaminkabir",
+  "name": "Al-Amin Kabir",
+  "source_file": "036 - Al-Amin Kabir.jpg",
+  "source_page": "https://vizibleseo.com/best-seo-expert-in-bangladesh/",
+  "image_url": "https://vizibleseo.com/wp-content/uploads/2024/01/Al-Amin-Kabir.webp",
+  "note": "named photo in SEO experts list (cleaner than tilted freelancer profile shot)",
+  "confidence": "standard",
+  "crop": [
+   0,
+   0,
+   512,
+   512
+  ],
+  "source_size": [
+   512,
+   512
+  ],
+  "image": "assets/portraits/alaminkabir.webp",
+  "thumb": "assets/portraits/alaminkabir-sm.webp"
+ },
+ {
+  "no": 37,
+  "slug": "mdyeasinsarker",
+  "name": "MD Yeasin Sarker",
+  "source_file": "037 - MD Yeasin Sarker.jpg",
+  "source_page": "https://yeasin.serphit.com/",
+  "image_url": "https://video.xx.fbcdn.net/o1/v/t2/f2/m343/AQOeKFouXEbBru9M0xyaG_KOM3e-DV9SH4Dp6_ql_vV6cJd-rpZE9KTbafKq5vkzTuqW09HcjwezYMDfH0vg-a4BDjz5?_nc_ht=video.xx.fbcdn.net&_nc_sid=d0ad10&ccb=9-4&oh=00_AQaiIaqPEw3j5khzFPwoWzYuAYt0HkCmvpdNaxcv7WJY4g&oe=6B3548EF",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   0,
+   0,
+   800,
+   800
+  ],
+  "source_size": [
+   800,
+   800
+  ],
+  "image": "assets/portraits/mdyeasinsarker.webp",
+  "thumb": "assets/portraits/mdyeasinsarker-sm.webp"
+ },
+ {
+  "no": 38,
+  "slug": "nazmulasif",
+  "name": "Nazmul Asif",
+  "source_file": "038 - Nazmul Asif.jpg",
+  "source_page": "https://wpexposure.com/services/speed-optimization/",
+  "image_url": "https://wpexposure.com/wp-content/uploads/2026/08/nazmul-asif.webp",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   0,
+   0,
+   800,
+   800
+  ],
+  "source_size": [
+   800,
+   800
+  ],
+  "image": "assets/portraits/nazmulasif.webp",
+  "thumb": "assets/portraits/nazmulasif-sm.webp"
+ },
+ {
+  "no": 39,
+  "slug": "rifatahmed",
+  "name": "Rifat Ahmed",
+  "source_file": "039 - Rifat Ahmed.jpg",
+  "source_page": "https://monsterclaw.com/best-seo-agencies-in-bangladesh/",
+  "image_url": "https://video.xx.fbcdn.net/o1/v/t2/f2/m343/AQNEVNB0PEmuykJwCxxBixzpHqXZuadX6hu6iFoueaZ_fHOGSIO4VA-Xvt1E3WIugIRLr9SEqN3kCHFCNp582UW4sVWe?_nc_ht=video.xx.fbcdn.net&_nc_sid=d0ad10&ccb=9-4&oh=00_AQa0VBv91lBYg5r3s6ZmzWglb-Z918OoWmJWLfU4vb63Ig&oe=6B3563F3",
+  "note": "own agency site portrait (replaced far desk shot)",
+  "confidence": "standard",
+  "crop": [
+   75,
+   0,
+   419,
+   344
+  ],
+  "source_size": [
+   512,
+   512
+  ],
+  "image": "assets/portraits/rifatahmed.webp",
+  "thumb": "assets/portraits/rifatahmed-sm.webp"
+ },
+ {
+  "no": 40,
+  "slug": "tuhinparvez",
+  "name": "Tuhin Parvez",
+  "source_file": "040 - Tuhin Parvez.jpg",
+  "source_page": "https://onelittleweb.com/about-us/",
+  "image_url": "https://onelittleweb.com/wp-content/uploads/2025/01/2.jpg.webp",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   228,
+   45,
+   610,
+   427
+  ],
+  "source_size": [
+   800,
+   800
+  ],
+  "image": "assets/portraits/tuhinparvez.webp",
+  "thumb": "assets/portraits/tuhinparvez-sm.webp"
+ },
+ {
+  "no": 41,
+  "slug": "mahadihasansagor",
+  "name": "Mahadi Hasan Sagor",
+  "source_file": "041 - Mahadi Hasan Sagor.jpg",
+  "source_page": "https://geekysocial.com/webinar/is-ai-recommending-your-brand-or-your-competitors/",
+  "image_url": "https://video.xx.fbcdn.net/o1/v/t2/f2/m343/AQMG-qG0asqrRI0nwh77zh10jsJXXMrcrnBHVPG0o7PvCU_RW8feuflaU3c5_OI1iubDBPcQ6i3CZNd2AI1Pkw_zOc_g?_nc_ht=video.xx.fbcdn.net&_nc_sid=d0ad10&ccb=9-4&oh=00_AQYXwvx7qv3lbT_qri_K4osAyL99o-04BDFPQnhgHGidfw&oe=6B355F49",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   43,
+   0,
+   268,
+   225
+  ],
+  "source_size": [
+   342,
+   353
+  ],
+  "image": "assets/portraits/mahadihasansagor.webp",
+  "thumb": "assets/portraits/mahadihasansagor-sm.webp"
+ },
+ {
+  "no": 42,
+  "slug": "mdsaimumhossain",
+  "name": "Md Saimum Hossain",
+  "source_file": "042 - Md Saimum Hossain.jpg",
+  "source_page": "https://futurestartup.com/2015/02/19/the-geeky-story/",
+  "image_url": "https://futurestartup.com/wp-content/uploads/2015/02/Muhammad-Saimum-Hossain.jpg",
+  "note": "named photo in GEEKY story (replaced YouTube frame)",
+  "confidence": "standard",
+  "crop": [
+   124,
+   0,
+   794,
+   669
+  ],
+  "source_size": [
+   800,
+   669
+  ],
+  "image": "assets/portraits/mdsaimumhossain.webp",
+  "thumb": "assets/portraits/mdsaimumhossain-sm.webp"
+ },
+ {
+  "no": 43,
+  "slug": "riyadshahirahmedhusain",
+  "name": "Riyad Shahir Ahmed Husain",
+  "source_file": "043 - Riyad Shahir Ahmed Husain.jpg",
+  "source_page": "https://futurestartup.com/2018/11/01/13-beautiful-fs-interviews-to-inspire-a-new-beginning/",
+  "image_url": "https://futurestartup.com/wp-content/uploads/2017/11/Riyad-Shahir-Ahmed-Husain.jpg",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   291,
+   3,
+   516,
+   228
+  ],
+  "source_size": [
+   800,
+   533
+  ],
+  "image": "assets/portraits/riyadshahirahmedhusain.webp",
+  "thumb": "assets/portraits/riyadshahirahmedhusain-sm.webp"
+ },
+ {
+  "no": 44,
+  "slug": "ovickalam",
+  "name": "Ovick Alam",
+  "source_file": "044 - Ovick Alam.jpg",
+  "source_page": "https://ovickalam.com/",
+  "image_url": "https://ovickalam.com/img/ovick-alam.jpg",
+  "note": "own website portrait with full name in filename",
+  "confidence": "standard",
+  "crop": [
+   0,
+   0,
+   480,
+   480
+  ],
+  "source_size": [
+   480,
+   600
+  ],
+  "image": "assets/portraits/ovickalam.webp",
+  "thumb": "assets/portraits/ovickalam-sm.webp"
+ },
+ {
+  "no": 45,
+  "slug": "anishannanchowdhury",
+  "name": "Anis Hannan Chowdhury",
+  "source_file": "045 - Anis Hannan Chowdhury.jpg",
+  "source_page": "https://commward.com/ctshowcase-team-member/anis-hannan-chowdhury-2/",
+  "image_url": "https://commward.com/wp-content/uploads/2024/10/ANIS-HANNAN-CHOWDHURY.png",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   0,
+   0,
+   799,
+   799
+  ],
+  "source_size": [
+   800,
+   799
+  ],
+  "image": "assets/portraits/anishannanchowdhury.webp",
+  "thumb": "assets/portraits/anishannanchowdhury-sm.webp"
+ },
+ {
+  "no": 46,
+  "slug": "mdmahbuburrahman",
+  "name": "Md. Mahbubur Rahman",
+  "source_file": "046 - Md. Mahbubur Rahman.jpg",
+  "source_page": "https://www.bestseo.com.bd/best-seo-expert/",
+  "image_url": "https://video.xx.fbcdn.net/o1/v/t2/f2/m343/AQO2HaqkpvwHbFDGLM2d49KdVo8yp-6ajDjc_qPcE-PFaazMQzd8b2e0Fq_Aj27KGf53my-dLBIoMI3GYytOXnSCOhQk?_nc_ht=video.xx.fbcdn.net&_nc_sid=d0ad10&ccb=9-4&oh=00_AQbTVPRsm_J34NcpxNZqWRGu0kvo11MT1l_Sj2vJcrX7rA&oe=6B354839",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   0,
+   0,
+   400,
+   400
+  ],
+  "source_size": [
+   400,
+   500
+  ],
+  "image": "assets/portraits/mdmahbuburrahman.webp",
+  "thumb": "assets/portraits/mdmahbuburrahman-sm.webp"
+ },
+ {
+  "no": 47,
+  "slug": "amanatmossallitaju",
+  "name": "Amanat Mossalli Taju",
+  "source_file": "047 - Amanat Mossalli Taju.jpg",
+  "source_page": "https://amanatmossalli.com/bn/",
+  "image_url": "https://amanatmossalli.com/wp-content/themes/amanat/assets/photo/amanat-about.webp",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   175,
+   6,
+   667,
+   499
+  ],
+  "source_size": [
+   800,
+   800
+  ],
+  "image": "assets/portraits/amanatmossallitaju.webp",
+  "thumb": "assets/portraits/amanatmossallitaju-sm.webp"
+ },
+ {
+  "no": 48,
+  "slug": "tajulislam",
+  "name": "Tajul Islam",
+  "source_file": "048 - Tajul Islam.jpg",
+  "source_page": "https://ngital.com",
+  "image_url": "https://video.xx.fbcdn.net/o1/v/t2/f2/m343/AQPdc3T4eFGS8O4crmzNKOfKIHKZdtts65rGlMIZDm7i3vsLU61TS3I1vWa3gZluV2cAmDHTRgOelhEvl2X76VlH7GdW?_nc_ht=video.xx.fbcdn.net&_nc_sid=d0ad10&ccb=9-4&oh=00_AQY69f60iybXivGrZ8NN0ZAEr3L_v7yBiwJwUH6WVxaiQQ&oe=6B353F28",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   0,
+   0,
+   600,
+   600
+  ],
+  "source_size": [
+   600,
+   750
+  ],
+  "image": "assets/portraits/tajulislam.webp",
+  "thumb": "assets/portraits/tajulislam-sm.webp"
+ },
+ {
+  "no": 49,
+  "slug": "mohammadabukowsershaki",
+  "name": "Mohammad Abu Kowser Shaki",
+  "source_file": "049 - Mohammad Abu Kowser Shaki.jpg",
+  "source_page": "https://www.adfixagency.com/fr/team/kowser-shaki/",
+  "image_url": "https://mlvs7o7hvf4z.i.optimole.com/w:655/h:655/q:mauto/f:best/ig:avif/https://www.adfixagency.com/wp-content/uploads/Best-SEO-Expert-in-Bangladesh-Kowser-Shaki.png",
+  "note": "agency team-page headshot (replaced AI-looking desk portrait)",
+  "confidence": "standard",
+  "crop": [
+   0,
+   0,
+   655,
+   655
+  ],
+  "source_size": [
+   655,
+   655
+  ],
+  "image": "assets/portraits/mohammadabukowsershaki.webp",
+  "thumb": "assets/portraits/mohammadabukowsershaki-sm.webp"
+ },
+ {
+  "no": 50,
+  "slug": "mdhabibullahhabib",
+  "name": "Md Habibullah Habib",
+  "source_file": "050 - Md Habibullah Habib.jpg",
+  "source_page": "https://creativemarketersbd.com/about-us/",
+  "image_url": "https://creativemarketersbd.com/wp-content/uploads/habib-founder.jpg",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   0,
+   0,
+   760,
+   760
+  ],
+  "source_size": [
+   760,
+   760
+  ],
+  "image": "assets/portraits/mdhabibullahhabib.webp",
+  "thumb": "assets/portraits/mdhabibullahhabib-sm.webp"
+ },
+ {
+  "no": 51,
+  "slug": "mahmudulhasanmaruf",
+  "name": "Mahmudul Hasan Maruf",
+  "source_file": "051 - Mahmudul Hasan Maruf.jpg",
+  "source_page": "https://infinitymarketr.com/blog/reliable-digital-marketing-agency-bangladesh",
+  "image_url": "https://infinitymarketr.com/_next/image?url=https%3A%2F%2Fmedia.infinitymarketr.com%2Ffiles%2F1783662264400-66f03868-c549-4200-a565-b92e9118d2ec-ceo-maruf.jpg&w=3840&q=75",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   0,
+   0,
+   640,
+   640
+  ],
+  "source_size": [
+   640,
+   640
+  ],
+  "image": "assets/portraits/mahmudulhasanmaruf.webp",
+  "thumb": "assets/portraits/mahmudulhasanmaruf-sm.webp"
+ },
+ {
+  "no": 52,
+  "slug": "likhonahmed",
+  "name": "Likhon Ahmed",
+  "source_file": "052 - Likhon Ahmed.jpg",
+  "source_page": "https://a1technovation.com/blog/best-european-vps-providers/",
+  "image_url": "https://video.xx.fbcdn.net/o1/v/t2/f2/m343/AQO7vuLy2Uj_li7yeSHNBt5UfAzOjkM7FZycPnyg_okZngECDgX-zFZivJ0igr5rqv_XnoXyxOOrqOmVr3q-l26dkM9o?_nc_ht=video.xx.fbcdn.net&_nc_sid=d0ad10&ccb=9-4&oh=00_AQZfTCn5uG7zzeBcadjyZywbKsa7HZT4_-5Gn2JDbSoY_A&oe=6B35404A",
+  "note": "cropped to subject",
+  "confidence": "standard",
+  "crop": [
+   101,
+   143,
+   515,
+   556
+  ],
+  "source_size": [
+   523,
+   800
+  ],
+  "image": "assets/portraits/likhonahmed.webp",
+  "thumb": "assets/portraits/likhonahmed-sm.webp"
+ },
+ {
+  "no": 53,
+  "slug": "aladilashrafisaikat",
+  "name": "Al Adil Ashrafi Saikat",
+  "source_file": "053 - Al Adil Ashrafi Saikat.jpg",
+  "source_page": "https://markimist.com/about-us",
+  "image_url": "https://markimist.com/_next/image?url=%2Fabout%2Ffounder-adil.png&w=640&q=75",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   4,
+   0,
+   431,
+   427
+  ],
+  "source_size": [
+   444,
+   800
+  ],
+  "image": "assets/portraits/aladilashrafisaikat.webp",
+  "thumb": "assets/portraits/aladilashrafisaikat-sm.webp"
+ },
+ {
+  "no": 54,
+  "slug": "nazmulhasannazmulnikhil",
+  "name": "Nazmul Hasan (Nazmul Nikhil)",
+  "source_file": "054 - Nazmul Hasan (Nazmul Nikhil).jpg",
+  "source_page": "https://nazmulnikhil.com/tools/",
+  "image_url": "https://video.xx.fbcdn.net/o1/v/t2/f2/m343/AQNRoKUHSZA3DXtMCcCco3-PlP02Lh72YCAWuudegHGNjSQ3cneBa8nu6rUUADQ0Dg_pxyZ4ukipacb1KG1-wfXtiGrn?_nc_ht=video.xx.fbcdn.net&_nc_sid=d0ad10&ccb=9-4&oh=00_AQZ6CTbqWwvJ2JCqXwQkhMGFeTnnzVNcE_anXoomfWwnAQ&oe=6B35425A",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   0,
+   0,
+   800,
+   800
+  ],
+  "source_size": [
+   800,
+   800
+  ],
+  "image": "assets/portraits/nazmulhasannazmulnikhil.webp",
+  "thumb": "assets/portraits/nazmulhasannazmulnikhil-sm.webp"
+ },
+ {
+  "no": 55,
+  "slug": "mainulhossain",
+  "name": "Mainul Hossain",
+  "source_file": "055 - Mainul Hossain.jpg",
+  "source_page": "https://www.mainul.bd/",
+  "image_url": "https://www.mainul.bd/assets/img/mainul-hossain-banker-and-marketer.jpg",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   23,
+   55,
+   640,
+   673
+  ],
+  "source_size": [
+   640,
+   800
+  ],
+  "image": "assets/portraits/mainulhossain.webp",
+  "thumb": "assets/portraits/mainulhossain-sm.webp"
+ },
+ {
+  "no": 56,
+  "slug": "mtowfiqularafat",
+  "name": "M. Towfiqul Arafat",
+  "source_file": "056 - M. Towfiqul Arafat.jpg",
+  "source_page": "https://towfiqularafat.com/",
+  "image_url": "https://video.xx.fbcdn.net/o1/v/t2/f2/m343/AQNUu8sjQFP_SBcBTH43Mn4gn5nt-wsIj-isy421kgtbldDlN-NZzQZMFmkXQttDfF7WXvIkEtYi2IcDMJ2dErLrIxYU?_nc_ht=video.xx.fbcdn.net&_nc_sid=d0ad10&ccb=9-4&oh=00_AQbz2oSE2_5KoMKQzPZ9JOD_mivhcFjMtiBMThJOXVJ7oQ&oe=6B353831",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   57,
+   0,
+   594,
+   538
+  ],
+  "source_size": [
+   640,
+   800
+  ],
+  "image": "assets/portraits/mtowfiqularafat.webp",
+  "thumb": "assets/portraits/mtowfiqularafat-sm.webp"
+ },
+ {
+  "no": 57,
+  "slug": "shamimahmed",
+  "name": "Shamim Ahmed",
+  "source_file": "057 - Shamim Ahmed.jpg",
+  "source_page": "https://imshamim.com/photos/",
+  "image_url": "https://imshamim.com/wp-content/uploads/2025/07/Shamim-10.jpg",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   148,
+   48,
+   501,
+   401
+  ],
+  "source_size": [
+   617,
+   800
+  ],
+  "image": "assets/portraits/shamimahmed.webp",
+  "thumb": "assets/portraits/shamimahmed-sm.webp"
+ },
+ {
+  "no": 58,
+  "slug": "sumitsaha",
+  "name": "Sumit Saha",
+  "source_file": "058 - Sumit Saha.jpg",
+  "source_page": "https://dhaka.wordcamp.org/2025/speaker/sumit-saha/",
+  "image_url": "https://secure.gravatar.com/avatar/967a23251a1425629b23fb6d560e2488a620652fd34d35577e1a44bcfe53175c?s=512&d=mm&r=g",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   0,
+   0,
+   512,
+   512
+  ],
+  "source_size": [
+   512,
+   512
+  ],
+  "image": "assets/portraits/sumitsaha.webp",
+  "thumb": "assets/portraits/sumitsaha-sm.webp"
+ },
+ {
+  "no": 59,
+  "slug": "rakibhasanprian",
+  "name": "Rakib Hasan Prian",
+  "source_file": "059 - Rakib Hasan Prian.jpg",
+  "source_page": "https://goaivisibility.com/team",
+  "image_url": "https://goaivisibility.com/_next/image?url=%2Fimages%2Frakib-prian.jpg&w=3840&q=75",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   186,
+   49,
+   726,
+   590
+  ],
+  "source_size": [
+   800,
+   800
+  ],
+  "image": "assets/portraits/rakibhasanprian.webp",
+  "thumb": "assets/portraits/rakibhasanprian-sm.webp"
+ },
+ {
+  "no": 60,
+  "slug": "sakibquraishe",
+  "name": "Sakib Quraishe",
+  "source_file": "060 - Sakib Quraishe.jpg",
+  "source_page": "https://sakibquraishe.com/hire-me/",
+  "image_url": "https://sakibquraishe.com/images/sakib-quraishe-portrait-1200.webp",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   283,
+   27,
+   729,
+   472
+  ],
+  "source_size": [
+   800,
+   800
+  ],
+  "image": "assets/portraits/sakibquraishe.webp",
+  "thumb": "assets/portraits/sakibquraishe-sm.webp"
+ },
+ {
+  "no": 61,
+  "slug": "ratulroy",
+  "name": "Ratul Roy",
+  "source_file": "061 - Ratul Roy.jpg",
+  "source_page": "https://ratulroy.com/",
+  "image_url": "https://ratulroy.com/_astro/ratul-roy.gAZ_fctC_Z2cWNRz.webp",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   62,
+   0,
+   432,
+   371
+  ],
+  "source_size": [
+   520,
+   520
+  ],
+  "image": "assets/portraits/ratulroy.webp",
+  "thumb": "assets/portraits/ratulroy-sm.webp"
+ },
+ {
+  "no": 62,
+  "slug": "prosengitkundu",
+  "name": "Prosengit Kundu",
+  "source_file": "062 - Prosengit Kundu.jpg",
+  "source_page": "https://prosengitkundu.top/about",
+  "image_url": "https://www.prosengitkundu.top/assets/images/prosengit-kundu-professional.jpg",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   172,
+   7,
+   641,
+   476
+  ],
+  "source_size": [
+   800,
+   800
+  ],
+  "image": "assets/portraits/prosengitkundu.webp",
+  "thumb": "assets/portraits/prosengitkundu-sm.webp"
+ },
+ {
+  "no": 63,
+  "slug": "rahatulashiqtamal",
+  "name": "Rahatul Ashiq Tamal",
+  "source_file": "063 - Rahatul Ashiq Tamal.jpg",
+  "source_page": "https://freelancertamal.com/",
+  "image_url": "https://freelancertamal.com/assets/tamal-portrait-hYejBtOx.webp",
+  "note": "cropped to subject",
+  "confidence": "standard",
+  "crop": [
+   17,
+   0,
+   312,
+   294
+  ],
+  "source_size": [
+   327,
+   485
+  ],
+  "image": "assets/portraits/rahatulashiqtamal.webp",
+  "thumb": "assets/portraits/rahatulashiqtamal-sm.webp"
+ },
+ {
+  "no": 64,
+  "slug": "kamranahammedaman",
+  "name": "Kamran Ahammed Aman",
+  "source_file": "064 - Kamran Ahammed Aman.jpg",
+  "source_page": "https://kamranahammedaman.com/",
+  "image_url": "https://kamranahammedaman.com/wp-content/uploads/2026/10/kamran.jpg",
+  "note": "hero photo on own website, alt text is his full name (earlier file was named Saifur-Saif, likely a client)",
+  "confidence": "standard",
+  "crop": [
+   39,
+   87,
+   485,
+   532
+  ],
+  "source_size": [
+   600,
+   800
+  ],
+  "image": "assets/portraits/kamranahammedaman.webp",
+  "thumb": "assets/portraits/kamranahammedaman-sm.webp"
+ },
+ {
+  "no": 65,
+  "slug": "shakilsarker",
+  "name": "Shakil Sarker",
+  "source_file": "065 - Shakil Sarker.jpg",
+  "source_page": "https://www.shakilsarkerseo.com/bn",
+  "image_url": "https://www.shakilsarkerseo.com/assets/shakil-sarker-Bf9YvBQ7.png",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   0,
+   0,
+   504,
+   504
+  ],
+  "source_size": [
+   533,
+   800
+  ],
+  "image": "assets/portraits/shakilsarker.webp",
+  "thumb": "assets/portraits/shakilsarker-sm.webp"
+ },
+ {
+  "no": 66,
+  "slug": "rakibulhasanrazu",
+  "name": "Rakibul Hasan Razu",
+  "source_file": "066 - Rakibul Hasan Razu.jpg",
+  "source_page": "https://www.bestseoexpertbd.com/",
+  "image_url": "https://www.bestseoexpertbd.com/_next/image?url=%2Fimages%2Foffice.jpg&w=640&q=75",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   0,
+   76,
+   440,
+   516
+  ],
+  "source_size": [
+   498,
+   800
+  ],
+  "image": "assets/portraits/rakibulhasanrazu.webp",
+  "thumb": "assets/portraits/rakibulhasanrazu-sm.webp"
+ },
+ {
+  "no": 67,
+  "slug": "provashsarker",
+  "name": "Provash Sarker",
+  "source_file": "067 - Provash Sarker.jpg",
+  "source_page": "https://sarkerprovash.medium.com/about",
+  "image_url": "https://miro.medium.com/v2/resize:fit:2400/0*TGH_JlGryp58Crg_.jpg",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   0,
+   0,
+   512,
+   512
+  ],
+  "source_size": [
+   512,
+   512
+  ],
+  "image": "assets/portraits/provashsarker.webp",
+  "thumb": "assets/portraits/provashsarker-sm.webp"
+ },
+ {
+  "no": 68,
+  "slug": "tahijulislamfahim",
+  "name": "Tahijul Islam Fahim",
+  "source_file": "068 - Tahijul Islam Fahim.jpg",
+  "source_page": "https://tahijulislamfahim.com/",
+  "image_url": "https://tahijulislamfahim.com/wp-content/uploads/2026/12/tahijul-islam-fahim-seo-specialist-sylhet.webp",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   55,
+   0,
+   415,
+   360
+  ],
+  "source_size": [
+   440,
+   360
+  ],
+  "image": "assets/portraits/tahijulislamfahim.webp",
+  "thumb": "assets/portraits/tahijulislamfahim-sm.webp"
+ },
+ {
+  "no": 69,
+  "slug": "bijoydevnath",
+  "name": "Bijoy Devnath",
+  "source_file": "069 - Bijoy Devnath.jpg",
+  "source_page": "https://bijoydevnath.netlify.app/",
+  "image_url": "https://bijoydevnath.netlify.app/assets/profile-photo.png",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   0,
+   0,
+   508,
+   508
+  ],
+  "source_size": [
+   508,
+   800
+  ],
+  "image": "assets/portraits/bijoydevnath.webp",
+  "thumb": "assets/portraits/bijoydevnath-sm.webp"
+ },
+ {
+  "no": 70,
+  "slug": "rowshanali",
+  "name": "Rowshan Ali",
+  "source_file": "070 - Rowshan Ali.jpg",
+  "source_page": "https://rowshandigital.netlify.app/",
+  "image_url": "https://rowshandigital.netlify.app/src/assets/images/hero_founder_crimson_blend_1796556427408.jpg",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   63,
+   0,
+   783,
+   721
+  ],
+  "source_size": [
+   800,
+   800
+  ],
+  "image": "assets/portraits/rowshanali.webp",
+  "thumb": "assets/portraits/rowshanali-sm.webp"
+ },
+ {
+  "no": 71,
+  "slug": "abduljabbaralnahid",
+  "name": "Abdul Jabbar Al Nahid",
+  "source_file": "071 - Abdul Jabbar Al Nahid.jpg",
+  "source_page": "https://abnahid.com/about",
+  "image_url": "https://abnahid.com/_next/image?url=https%3A%2F%2Fcdn.abnahid.com%2Fprofile%2Fabdul-jabbar-al-nahid-66496.webp&w=640&q=75",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   0,
+   0,
+   449,
+   449
+  ],
+  "source_size": [
+   449,
+   567
+  ],
+  "image": "assets/portraits/abduljabbaralnahid.webp",
+  "thumb": "assets/portraits/abduljabbaralnahid-sm.webp"
+ },
+ {
+  "no": 72,
+  "slug": "mohammadparvezislam",
+  "name": "Mohammad Parvez Islam",
+  "source_file": "072 - Mohammad Parvez Islam.jpg",
+  "source_page": "https://www.seoexpertparvez.com/book-a-consultation/",
+  "image_url": "https://video.xx.fbcdn.net/o1/v/t2/f2/m343/AQMkPI4H6b1QSwUn8eois-33k67unA0HOjKwIvhcuLI0qxaueGqqn2p9reD2vmbNW8q3i9PKQ50AqqecmBRYBPWy9KyO?_nc_ht=video.xx.fbcdn.net&_nc_sid=d0ad10&ccb=9-4&oh=00_AQZKmRWf1dkWH4DZQW7S58m5__O3IYgPI90vAIadQC55Fw&oe=6B35527E",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   2,
+   0,
+   622,
+   620
+  ],
+  "source_size": [
+   622,
+   800
+  ],
+  "image": "assets/portraits/mohammadparvezislam.webp",
+  "thumb": "assets/portraits/mohammadparvezislam-sm.webp"
+ },
+ {
+  "no": 73,
+  "slug": "sharifkhan",
+  "name": "Sharif Khan",
+  "source_file": "073 - Sharif Khan.jpg",
+  "source_page": "https://sharif-khan-seo.lovable.app/",
+  "image_url": "https://cdn.sharifkhan.net/sharif-profile.jpg",
+  "note": "profile photo from own website (replaced OG screenshot), cropped to subject | cropped to subject",
+  "confidence": "standard",
+  "crop": [
+   0,
+   0,
+   424,
+   424
+  ],
+  "source_size": [
+   424,
+   480
+  ],
+  "image": "assets/portraits/sharifkhan.webp",
+  "thumb": "assets/portraits/sharifkhan-sm.webp"
+ },
+ {
+  "no": 74,
+  "slug": "emrulhasansohel",
+  "name": "Emrul Hasan Sohel",
+  "source_file": "074 - Emrul Hasan Sohel.jpg",
+  "source_page": "https://freelanceremrul.com/",
+  "image_url": "https://video.xx.fbcdn.net/o1/v/t2/f2/m343/AQOsFotFmshMM6KCtdvcExMHGpvu-nHnjibN015hwQObPLL0aT_ShnXbqNBNrBQ43gunDdKWnFThWq59vNij_9LLNDYx?_nc_ht=video.xx.fbcdn.net&_nc_sid=d0ad10&ccb=9-4&oh=00_AQZ8-ex2rnXIHYt5_2xS88GNU41Lqu436k58oI7KieErjw&oe=6B354474",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   64,
+   39,
+   540,
+   516
+  ],
+  "source_size": [
+   662,
+   662
+  ],
+  "image": "assets/portraits/emrulhasansohel.webp",
+  "thumb": "assets/portraits/emrulhasansohel-sm.webp"
+ },
+ {
+  "no": 75,
+  "slug": "mdtajmulhossain",
+  "name": "Md Tajmul Hossain",
+  "source_file": "075 - Md Tajmul Hossain.jpg",
+  "source_page": "https://tajmultech.lovable.app/",
+  "image_url": "https://tajmultech.lovable.app/__l5e/assets-v1/89f6fd1a-f06a-479e-8738-e034dad2638f/tajmul-portrait.jpg",
+  "note": "portrait from MD Tajmul Hossain digital-marketer portfolio; Sync Digital Media site blocked by firewall, identity medium confidence",
+  "confidence": "medium",
+  "crop": [
+   165,
+   15,
+   676,
+   526
+  ],
+  "source_size": [
+   800,
+   800
+  ],
+  "image": "assets/portraits/mdtajmulhossain.webp",
+  "thumb": "assets/portraits/mdtajmulhossain-sm.webp"
+ },
+ {
+  "no": 76,
+  "slug": "mehedihasanjuwel",
+  "name": "Mehedi Hasan Juwel",
+  "source_file": "076 - Mehedi Hasan Juwel.jpg",
+  "source_page": "https://mehedihasanjuwel.com/seo-consultant-in-khulna/",
+  "image_url": "https://mehedihasanjuwel.com/wp-content/uploads/2026/05/Mehedi-Hasan-Juwel-SEO-Expert-and-CEO-of-RESTPLEX-Digital.png",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   40,
+   0,
+   412,
+   371
+  ],
+  "source_size": [
+   435,
+   435
+  ],
+  "image": "assets/portraits/mehedihasanjuwel.webp",
+  "thumb": "assets/portraits/mehedihasanjuwel-sm.webp"
+ },
+ {
+  "no": 77,
+  "slug": "simantatalukder",
+  "name": "Simanta Talukder",
+  "source_file": "077 - Simanta Talukder.jpg",
+  "source_page": "https://www.simantatalukder.com/",
+  "image_url": "https://www.simantatalukder.com/wp-content/uploads/2026/07/ChatGPT_Image_Jul_26_2026_03_28_00_PM_optimized_350.png",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   0,
+   0,
+   337,
+   337
+  ],
+  "source_size": [
+   337,
+   505
+  ],
+  "image": "assets/portraits/simantatalukder.webp",
+  "thumb": "assets/portraits/simantatalukder-sm.webp"
+ },
+ {
+  "no": 78,
+  "slug": "mdmahabubalam",
+  "name": "Md Mahabub Alam",
+  "source_file": "078 - Md Mahabub Alam.jpg",
+  "source_page": "https://www.solvementunit.com/",
+  "image_url": "https://video.xx.fbcdn.net/o1/v/t2/f2/m343/AQPXtPi9v8FqbU28ALsfxI7gDU3gZ1VoDnqjOCTpuqt2iWRlYrpW3ubTSlkExBhnvJ5kW2lAO4S3tKUDxukpkDPfwJxd?_nc_ht=video.xx.fbcdn.net&_nc_sid=d0ad10&ccb=9-4&oh=00_AQbnvS6dMXIH7huOG0E0YIgfR69GtXnP9iGKLBv9nEkQjw&oe=6B354A43",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   232,
+   52,
+   598,
+   417
+  ],
+  "source_size": [
+   800,
+   800
+  ],
+  "image": "assets/portraits/mdmahabubalam.webp",
+  "thumb": "assets/portraits/mdmahabubalam-sm.webp"
+ },
+ {
+  "no": 79,
+  "slug": "mshahariajjaman",
+  "name": "M Shahariajjaman",
+  "source_file": "079 - M Shahariajjaman.jpg",
+  "source_page": "https://www.shaharia.top/",
+  "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCMNSeq_NCGfPQ5DUgD86mk2K81_s6GdoX8zFxUQ2AqORy7BHrY7Ilfky4t8QXVbvaay8z7UEU6m-3OH4CK8OQaWnTQCKgeYnq7O_g5V7ZxF2eQlw-bSDGPHZjJRPKrbGGxNLX5rVAkHEte3_kNJVLLQulz-hpOxtDQ-4hBErGSjRnD6DOzZgByzHs5Q/s1600/1000084424.png",
+  "note": "about photo on own website, alt text MD Shahariajjaman (earlier result was Md Shaharia Islam, a different person)",
+  "confidence": "standard",
+  "crop": [
+   0,
+   0,
+   800,
+   800
+  ],
+  "source_size": [
+   800,
+   800
+  ],
+  "image": "assets/portraits/mshahariajjaman.webp",
+  "thumb": "assets/portraits/mshahariajjaman-sm.webp"
+ },
+ {
+  "no": 80,
+  "slug": "shahjahankawsar",
+  "name": "Shahjahan Kawsar",
+  "source_file": "080 - Shahjahan Kawsar.jpg",
+  "source_page": "https://skawsarsyl.github.io/my-project",
+  "image_url": "https://skawsarsyl.github.io/my-project/images/profile.png",
+  "note": "profile photo on own portfolio, alt text is his full name",
+  "confidence": "standard",
+  "crop": [
+   0,
+   0,
+   467,
+   467
+  ],
+  "source_size": [
+   467,
+   534
+  ],
+  "image": "assets/portraits/shahjahankawsar.webp",
+  "thumb": "assets/portraits/shahjahankawsar-sm.webp"
+ },
+ {
+  "no": 81,
+  "slug": "azharulislamsojib",
+  "name": "Azharul Islam Sojib",
+  "source_file": "081 - Azharul Islam Sojib.jpg",
+  "source_page": "https://onsiteproroofing.com/team/michale-johnson/",
+  "image_url": "https://onsiteproroofing.com/wp-content/uploads/2024/07/Azhar-Sajeeb-5-370x505.jpeg",
+  "note": "same photo as his about.me/azharsajeeb profile, larger copy from a team page naming Azhar Sajeeb in the filename (replaced logo)",
+  "confidence": "standard",
+  "crop": [
+   0,
+   0,
+   370,
+   370
+  ],
+  "source_size": [
+   370,
+   505
+  ],
+  "image": "assets/portraits/azharulislamsojib.webp",
+  "thumb": "assets/portraits/azharulislamsojib-sm.webp"
+ },
+ {
+  "no": 82,
+  "slug": "fahimahmed",
+  "name": "Fahim Ahmed",
+  "source_file": "082 - Fahim Ahmed.jpg",
+  "source_page": "https://findfahim.com/about-us/",
+  "image_url": "https://findfahim.com/wp-content/uploads/2024/11/Brown-New-Website-Launching-Coming-Soon-Instagram-Post-1.webp",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   0,
+   0,
+   800,
+   800
+  ],
+  "source_size": [
+   800,
+   800
+  ],
+  "image": "assets/portraits/fahimahmed.webp",
+  "thumb": "assets/portraits/fahimahmed-sm.webp"
+ },
+ {
+  "no": 83,
+  "slug": "sirajulislam",
+  "name": "Sirajul Islam",
+  "source_file": "083 - Sirajul Islam.jpg",
+  "source_page": "https://www.sirajulislam.com/blog/the-ai-hybrid-workflow",
+  "image_url": "https://www.sirajulislam.com/assets/Sirajul-Islam-B9m88OGa.webp",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   50,
+   14,
+   573,
+   536
+  ],
+  "source_size": [
+   584,
+   800
+  ],
+  "image": "assets/portraits/sirajulislam.webp",
+  "thumb": "assets/portraits/sirajulislam-sm.webp"
+ },
+ {
+  "no": 84,
+  "slug": "mdsaifulislam",
+  "name": "MD Saiful Islam",
+  "source_file": "084 - MD Saiful Islam.jpg",
+  "source_page": "https://serpmentor.com/coaching",
+  "image_url": "https://serpmentor.com/images/thumbs/md-saiful-islam-tie-480.webp",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   0,
+   0,
+   480,
+   480
+  ],
+  "source_size": [
+   480,
+   480
+  ],
+  "image": "assets/portraits/mdsaifulislam.webp",
+  "thumb": "assets/portraits/mdsaifulislam-sm.webp"
+ },
+ {
+  "no": 85,
+  "slug": "mdmasumpramanik",
+  "name": "Md Masum Pramanik",
+  "source_file": "085 - Md Masum Pramanik.jpg",
+  "source_page": "https://masum.info.bd/",
+  "image_url": "https://masum.info.bd/wp-content/uploads/2024/10/ceo-md-masum-pramanik.png",
+  "note": "cropped to subject",
+  "confidence": "standard",
+  "crop": [
+   93,
+   0,
+   417,
+   323
+  ],
+  "source_size": [
+   466,
+   800
+  ],
+  "image": "assets/portraits/mdmasumpramanik.webp",
+  "thumb": "assets/portraits/mdmasumpramanik-sm.webp"
+ },
+ {
+  "no": 86,
+  "slug": "khairulislamrume",
+  "name": "Khair Ul Islam Rume",
+  "source_file": "086 - Khair Ul Islam Rume.jpg",
+  "source_page": "http://khairulislamrume.blogspot.com/",
+  "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiabopbb-3QoPYPJFrdKMLWhQAHrezTqIRUCprN69S3JriLDYcy2Ip4b7eWzCYrRVuibqLZqV8m5c5OjMCi7ZilfCY_KDMcrkg25qt4gp8lyyvgMatQ2GDxORZg-Whz_HGInoyq_hF6hSdnsm-4o3mUgWcBwWS-kX2mx78TSmS8_ST1IrUg5K6Mp5BJKz0/w1200-h630-p-k-no-nu/15%20Key%20Principles%20to%20Master%20Prompt%20Writing%20in%202026%20(Beginner%20to%20Expert%20Guide)-%20khair%20ul%20islam%C2%A0Rume.png",
+  "note": "cropped to subject",
+  "confidence": "standard",
+  "crop": [
+   0,
+   0,
+   504,
+   504
+  ],
+  "source_size": [
+   504,
+   630
+  ],
+  "image": "assets/portraits/khairulislamrume.webp",
+  "thumb": "assets/portraits/khairulislamrume-sm.webp"
+ },
+ {
+  "no": 87,
+  "slug": "mdjakirhossain",
+  "name": "Md Jakir Hossain",
+  "source_file": "087 - Md Jakir Hossain.jpg",
+  "source_page": "https://mdjakirhossain.com/",
+  "image_url": "https://mdjakirhossain.com/wp-content/uploads/2024/11/Jakir-PP.jpg",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   0,
+   0,
+   617,
+   617
+  ],
+  "source_size": [
+   617,
+   754
+  ],
+  "image": "assets/portraits/mdjakirhossain.webp",
+  "thumb": "assets/portraits/mdjakirhossain-sm.webp"
+ },
+ {
+  "no": 88,
+  "slug": "hasansumon",
+  "name": "Hasan Sumon",
+  "source_file": "088 - Hasan Sumon.jpg",
+  "source_page": "https://hasansumon.com/ebook/content-writing-with-ai",
+  "image_url": "https://hasansumon.com/script/public/images/course/hasan-sumon.jpg",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   0,
+   0,
+   800,
+   800
+  ],
+  "source_size": [
+   800,
+   800
+  ],
+  "image": "assets/portraits/hasansumon.webp",
+  "thumb": "assets/portraits/hasansumon-sm.webp"
+ },
+ {
+  "no": 89,
+  "slug": "wasikarahman",
+  "name": "Wasika Rahman",
+  "source_file": "089 - Wasika Rahman.jpg",
+  "source_page": "https://wasikarahman.com/",
+  "image_url": "https://wasikarahman.com/approved/wasika-portrait-480.webp",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   26,
+   0,
+   456,
+   429
+  ],
+  "source_size": [
+   480,
+   618
+  ],
+  "image": "assets/portraits/wasikarahman.webp",
+  "thumb": "assets/portraits/wasikarahman-sm.webp"
+ },
+ {
+  "no": 90,
+  "slug": "mdjahidhasan",
+  "name": "Md Jahid Hasan",
+  "source_file": "090 - Md Jahid Hasan.jpg",
+  "source_page": "https://mdjahidhasan.com/top-10-seo-experts-in-dallas-2026/",
+  "image_url": "https://mdjahidhasan.com/wp-content/uploads/2022/09/Jahid-Hasan-Best-SEO-Expert-and-Digital-Marketing-Consultant.jpg",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   12,
+   0,
+   688,
+   676
+  ],
+  "source_size": [
+   693,
+   676
+  ],
+  "image": "assets/portraits/mdjahidhasan.webp",
+  "thumb": "assets/portraits/mdjahidhasan-sm.webp"
+ },
+ {
+  "no": 91,
+  "slug": "faisalahamed",
+  "name": "Faisal Ahamed",
+  "source_file": "091 - Faisal Ahamed.jpg",
+  "source_page": "https://faisaleffect.com/",
+  "image_url": "https://video.xx.fbcdn.net/o1/v/t2/f2/m343/AQMRmA2qKiJiVRI_rrkGZQWQ9s5g_wRyK0V-fWqn6vY-s532zKgsvpdo79jlD9k0KbZUzuTeCVqSS3wRSz9GRxG6L79y?_nc_ht=video.xx.fbcdn.net&_nc_sid=d0ad10&ccb=9-4&oh=00_AQYywkPTypy-7TP5DnHZaT0iHqrItncTPWdyYPkkPCGK1A&oe=6B354145",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   23,
+   0,
+   800,
+   777
+  ],
+  "source_size": [
+   800,
+   777
+  ],
+  "image": "assets/portraits/faisalahamed.webp",
+  "thumb": "assets/portraits/faisalahamed-sm.webp"
+ },
+ {
+  "no": 92,
+  "slug": "shihabshaharia",
+  "name": "Shihab Shaharia",
+  "source_file": "092 - Shihab Shaharia.jpg",
+  "source_page": "https://shihab.digital/",
+  "image_url": "https://shihab.digital/wp-content/uploads/2026/12/shihab-portrait-web.webp",
+  "note": "portrait on own website, alt text is his full name",
+  "confidence": "standard",
+  "crop": [
+   112,
+   92,
+   408,
+   389
+  ],
+  "source_size": [
+   600,
+   800
+  ],
+  "image": "assets/portraits/shihabshaharia.webp",
+  "thumb": "assets/portraits/shihabshaharia-sm.webp"
+ },
+ {
+  "no": 93,
+  "slug": "masuksarkerbatista",
+  "name": "Masuk Sarker Batista",
+  "source_file": "093 - Masuk Sarker Batista.jpg",
+  "source_page": "https://masuksarkerbatista.com/",
+  "image_url": "https://masuksarkerbatista.com/_astro/hero-cap.DuEyRP-j_ZSHrLw.webp",
+  "note": "studio portrait on own website (replaced wide award shot)",
+  "confidence": "standard",
+  "crop": [
+   74,
+   0,
+   753,
+   679
+  ],
+  "source_size": [
+   800,
+   679
+  ],
+  "image": "assets/portraits/masuksarkerbatista.webp",
+  "thumb": "assets/portraits/masuksarkerbatista-sm.webp"
+ },
+ {
+  "no": 94,
+  "slug": "fahimulislamkhan",
+  "name": "Fahimul Islam Khan",
+  "source_file": "094 - Fahimul Islam Khan.jpg",
+  "source_page": "https://www.fahimulkhan.com/about/",
+  "image_url": "https://www.fahimulkhan.com/wp-content/uploads/2023/08/fahimul_Digital_marketing-removebg-preview-e1747496761722.png",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   67,
+   0,
+   443,
+   376
+  ],
+  "source_size": [
+   500,
+   500
+  ],
+  "image": "assets/portraits/fahimulislamkhan.webp",
+  "thumb": "assets/portraits/fahimulislamkhan-sm.webp"
+ },
+ {
+  "no": 95,
+  "slug": "mdshahidulislamsayed",
+  "name": "Md. Shahidul Islam (Sayed)",
+  "source_file": "095 - Md. Shahidul Islam (Sayed).jpg",
+  "source_page": "https://eshikhon.com.bd/md-shahidul-islam-sayed/",
+  "image_url": "https://eshikhon.com.bd/wp-content/uploads/2019/05/IMG_4760.jpg",
+  "note": "named instructor photo on eShikhon (replaced Udemy course graphic)",
+  "confidence": "standard",
+  "crop": [
+   0,
+   0,
+   460,
+   460
+  ],
+  "source_size": [
+   460,
+   460
+  ],
+  "image": "assets/portraits/mdshahidulislamsayed.webp",
+  "thumb": "assets/portraits/mdshahidulislamsayed-sm.webp"
+ },
+ {
+  "no": 96,
+  "slug": "adiptobarankarmaker",
+  "name": "Adipto Baran Karmaker",
+  "source_file": "096 - Adipto Baran Karmaker.jpg",
+  "source_page": "https://instructory.net/courses/shopify-dropshipping-basic-to-advanced-%28removed%29",
+  "image_url": "https://instructory-s3-storage-live.s3.brilliant.com.bd/profile_photos/TwIt2V41H8xgawDK0GdbDOr3eeDmCMXxAqcfR79U.jpeg",
+  "note": "cropped to subject | instructor profile photo from Instructory; identity medium confidence",
+  "confidence": "medium",
+  "crop": [
+   40,
+   0,
+   365,
+   326
+  ],
+  "source_size": [
+   413,
+   687
+  ],
+  "image": "assets/portraits/adiptobarankarmaker.webp",
+  "thumb": "assets/portraits/adiptobarankarmaker-sm.webp"
+ },
+ {
+  "no": 97,
+  "slug": "mdrayhanhimel",
+  "name": "Md. Rayhan Himel",
+  "source_file": "097 - Md. Rayhan Himel.jpg",
+  "source_page": "https://kodescape.com/author",
+  "image_url": "https://d23gwlnhax1og6.cloudfront.net/author/rayhan-himel.png",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   102,
+   0,
+   664,
+   562
+  ],
+  "source_size": [
+   800,
+   800
+  ],
+  "image": "assets/portraits/mdrayhanhimel.webp",
+  "thumb": "assets/portraits/mdrayhanhimel-sm.webp"
+ },
+ {
+  "no": 98,
+  "slug": "saifullahsaif",
+  "name": "Saifullah Saif",
+  "source_file": "098 - Saifullah Saif.jpg",
+  "source_page": "https://quickprosp.com/",
+  "image_url": "https://quickprosp.com/assets/images/saifullah-saif.jpg",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   0,
+   0,
+   800,
+   800
+  ],
+  "source_size": [
+   800,
+   800
+  ],
+  "image": "assets/portraits/saifullahsaif.webp",
+  "thumb": "assets/portraits/saifullahsaif-sm.webp"
+ },
+ {
+  "no": 99,
+  "slug": "uttamkumarsarker",
+  "name": "Uttam Kumar Sarker",
+  "source_file": "099 - Uttam Kumar Sarker.jpg",
+  "source_page": "https://twstalker.com/uttamkumarbd",
+  "image_url": "https://pbs.twimg.com/profile_images/1428124494284083204/qjlYneAM.jpg",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   32,
+   0,
+   400,
+   368
+  ],
+  "source_size": [
+   400,
+   400
+  ],
+  "image": "assets/portraits/uttamkumarsarker.webp",
+  "thumb": "assets/portraits/uttamkumarsarker-sm.webp"
+ },
+ {
+  "no": 100,
+  "slug": "masudulislam",
+  "name": "Masudul Islam",
+  "source_file": "100 - Masudul Islam.jpg",
+  "source_page": "https://masudseo.framer.ai/",
+  "image_url": "https://framerusercontent.com/images/LRsTnIWjEKyZw6k3zjXyIell1c.png?width=505&height=504",
+  "note": "photo at top of own portfolio next to his name",
+  "confidence": "standard",
+  "crop": [
+   78,
+   53,
+   393,
+   369
+  ],
+  "source_size": [
+   505,
+   504
+  ],
+  "image": "assets/portraits/masudulislam.webp",
+  "thumb": "assets/portraits/masudulislam-sm.webp"
+ },
+ {
+  "no": 101,
+  "slug": "shoaibsanto",
+  "name": "Shoaib Santo",
+  "source_file": "101 - Shoaib Santo.jpg",
+  "source_page": "https://www.shoaibsanto.com/",
+  "image_url": "https://www.shoaibsanto.com/img/shoaib-santo-seo-automation-specialist-920.webp",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   0,
+   0,
+   657,
+   657
+  ],
+  "source_size": [
+   657,
+   800
+  ],
+  "image": "assets/portraits/shoaibsanto.webp",
+  "thumb": "assets/portraits/shoaibsanto-sm.webp"
+ },
+ {
+  "no": 102,
+  "slug": "shahriarhasan",
+  "name": "Shahriar Hasan",
+  "source_file": "102 - Shahriar Hasan.jpg",
+  "source_page": "https://www.linkedin.com/posts/shahriar-hasan_a-fulfilling-teaching-journey-comes-to-an-activity-7511121293916950528-X8Gg",
+  "image_url": "https://media.licdn.com/dms/image/v2/D5603AQF-Y4QrSH713w/profile-displayphoto-scale_400_400/B56aCl_DKLIQAg-/0/1789491165076?e=2147483647&v=beta&t=H2thzavzkjSOm2TcjW5dQOyKI4V588EG_6MB99n2s04",
+  "note": "LinkedIn profile photo; slug matches sheet and post is about his UIU teaching",
+  "confidence": "standard",
+  "crop": [
+   0,
+   0,
+   400,
+   400
+  ],
+  "source_size": [
+   400,
+   400
+  ],
+  "image": "assets/portraits/shahriarhasan.webp",
+  "thumb": "assets/portraits/shahriarhasan-sm.webp"
+ },
+ {
+  "no": 103,
+  "slug": "mdsobuzhossain",
+  "name": "Md Sobuz Hossain",
+  "source_file": "103 - Md Sobuz Hossain.jpg",
+  "source_page": "https://www.mdsobuz.com/seo-expert-in-bangladesh/",
+  "image_url": "https://www.mdsobuz.com/sobuz-headshot.webp",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   0,
+   0,
+   667,
+   667
+  ],
+  "source_size": [
+   667,
+   800
+  ],
+  "image": "assets/portraits/mdsobuzhossain.webp",
+  "thumb": "assets/portraits/mdsobuzhossain-sm.webp"
+ },
+ {
+  "no": 104,
+  "slug": "zahirislam",
+  "name": "Zahir Islam",
+  "source_file": "104 - Zahir Islam.jpg",
+  "source_page": "https://www.zahirislam.com/index.html",
+  "image_url": "https://www.zahirislam.com/zahir.webp",
+  "note": "about portrait on own website (earlier boat photo was a different Zahir Islam)",
+  "confidence": "standard",
+  "crop": [
+   31,
+   0,
+   705,
+   673
+  ],
+  "source_size": [
+   778,
+   800
+  ],
+  "image": "assets/portraits/zahirislam.webp",
+  "thumb": "assets/portraits/zahirislam-sm.webp"
+ },
+ {
+  "no": 105,
+  "slug": "mdharunurrashid",
+  "name": "MD Harunur Rashid",
+  "source_file": "105 - MD Harunur Rashid.jpg",
+  "source_page": "https://mhrmasum.info",
+  "image_url": "https://mhrmasum.info/wp-content/uploads/2026/06/file_0000000058787208af80212f49a339e3-scaled.png",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   86,
+   52,
+   382,
+   349
+  ],
+  "source_size": [
+   450,
+   800
+  ],
+  "image": "assets/portraits/mdharunurrashid.webp",
+  "thumb": "assets/portraits/mdharunurrashid-sm.webp"
+ },
+ {
+  "no": 106,
+  "slug": "shahedparvej",
+  "name": "Shahed Parvej",
+  "source_file": "106 - Shahed Parvej.jpg",
+  "source_page": "https://shahedparvej.com/",
+  "image_url": "https://shahedparvej.com/_next/image?url=%2Fportrait.png&w=3840&q=75",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   36,
+   0,
+   528,
+   493
+  ],
+  "source_size": [
+   586,
+   800
+  ],
+  "image": "assets/portraits/shahedparvej.webp",
+  "thumb": "assets/portraits/shahedparvej-sm.webp"
+ },
+ {
+  "no": 107,
+  "slug": "iliassami",
+  "name": "Ilias Sami",
+  "source_file": "107 - Ilias Sami.jpg",
+  "source_page": "https://www.linkedin.com/posts/ilias-sami_something-important-happened-in-october-that-activity-7533812707926364160-XNlg",
+  "image_url": "https://media.licdn.com/dms/image/v2/D5603AQF8J_XvDUFviA/profile-displayphoto-shrink_400_400/B56ZV0pWMjHsAk-/0/1741418752612?e=2147483647&v=beta&t=9O4Pg3BBbaL-USeWq05T1I1T7UUELvqpanU1HOUlL2Q",
+  "note": "LinkedIn profile photo; slug matches sheet (replaced OG graphic with no person)",
+  "confidence": "standard",
+  "crop": [
+   38,
+   0,
+   346,
+   307
+  ],
+  "source_size": [
+   400,
+   400
+  ],
+  "image": "assets/portraits/iliassami.webp",
+  "thumb": "assets/portraits/iliassami-sm.webp"
+ },
+ {
+  "no": 108,
+  "slug": "ashikurrahman",
+  "name": "Ashikur Rahman",
+  "source_file": "108 - Ashikur Rahman.jpg",
+  "source_page": "https://hey-ash.com/",
+  "image_url": "https://hey-ash.com/img/ash-portrait.webp",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   122,
+   0,
+   675,
+   554
+  ],
+  "source_size": [
+   800,
+   800
+  ],
+  "image": "assets/portraits/ashikurrahman.webp",
+  "thumb": "assets/portraits/ashikurrahman-sm.webp"
+ },
+ {
+  "no": 109,
+  "slug": "ekramhossen",
+  "name": "Ekram Hossen",
+  "source_file": "109 - Ekram Hossen.jpg",
+  "source_page": "https://www.ekramhossen.com/roofing-seo-expert-in-pennsylvania/",
+  "image_url": "https://www.ekramhossen.com/wp-content/uploads/al_opt_content/IMAGE/www.ekramhossen.com/wp-content/uploads/2025/02/Ekram-Hossen-e1742676964630-480.webp.bv.webp",
+  "note": "",
+  "confidence": "standard",
+  "crop": [
+   2,
+   0,
+   439,
+   437
+  ],
+  "source_size": [
+   480,
+   716
+  ],
+  "image": "assets/portraits/ekramhossen.webp",
+  "thumb": "assets/portraits/ekramhossen-sm.webp"
+ },
+ {
+  "no": 110,
+  "slug": "azimjamshed",
+  "name": "Azim Jamshed",
+  "source_file": "110 - Azim Jamshed.jpg",
+  "source_page": "https://seoexpertazim.com/contact/",
+  "image_url": "https://video.xx.fbcdn.net/o1/v/t2/f2/m343/AQNnYGkHvt88bkCZ6lSx4Re56UnUMle0bz03-qbxS4zYz-0iP_imzxcBj-wqa-N2cqbbGWjtLjJcDurs6FKk3g5M-meI?_nc_ht=video.xx.fbcdn.net&_nc_sid=d0ad10&ccb=9-4&oh=00_AQb9Q0nGaS1G5_FK0F-pi7_btQFlhTJYW7DfVni4gDLdyg&oe=6B354191",
+  "note": "contact-page portrait on own website (replaced 3D-cubes scene)",
+  "confidence": "standard",
+  "crop": [
+   30,
+   0,
+   502,
+   472
+  ],
+  "source_size": [
+   533,
+   800
+  ],
+  "image": "assets/portraits/azimjamshed.webp",
+  "thumb": "assets/portraits/azimjamshed-sm.webp"
+ }
+]
